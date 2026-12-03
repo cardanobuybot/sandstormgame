@@ -1,10 +1,11 @@
 ---
 title: What Is Dune Clash? The Desert Build-and-Raid Game Explained
 short: What is Dune Clash?
-description: Dune Clash is a free strategy game for iPhone and browsers. Build a desert base, raid other players for oil and scrap, and survive a giant sand worm.
+description: Dune Clash is a free strategy game for iPhone, Android and browsers. Build a desert base, raid other players for oil and scrap, and survive a giant sand worm.
 category: basics
 order: 1
 date: 2026-11-25
+updated: 2026-12-03
 cover: keyart
 coverAlt: A giant sand worm rises against the sun behind a walled desert base
 related: dune-clash-beginners-guide, is-dune-clash-related-to-dune-or-clash-of-clans, how-to-download-dune-clash
@@ -17,7 +18,7 @@ That is the whole game in four sentences. The rest of this page fills in the det
 ## The short version
 
 - **Kind of game:** build-and-raid strategy. You grow a base over days and weeks and fight short battles against other players' bases.
-- **Where:** iPhone (App Store) and any web browser. Android is in testing on Google Play.
+- **Where:** iPhone (App Store), Android (Google Play) and any web browser.
 - **Price:** free, no ads. You can buy crystals to speed things up, and you also earn them by playing.
 - **Size of the game:** {{n:buildingCount}} buildings, {{n:unitCount}} units, {{n:citadelMax}} Citadel levels, two resources.
 - **Who makes it:** Sandstorm Game, an independent one-person studio.
@@ -79,6 +80,6 @@ Nothing to download and nothing to play. Crystals, the premium currency, finish 
 
 - **iPhone:** on the App Store, for iOS 15 or later. The game has not reached the stores of EU countries yet.
 - **Any browser:** the full game runs on the web with nothing to install, on a phone or a computer.
-- **Android:** in closed testing on Google Play, opening to everyone soon.
+- **Android:** on Google Play, for Android 7.0 or later.
 
 Details, links and what to do if the store says "not available" are in [how to download Dune Clash](/blog/how-to-download-dune-clash/). And no, the game is not connected to the Dune films or to Clash of Clans: [here is the story behind the name](/blog/is-dune-clash-related-to-dune-or-clash-of-clans/).

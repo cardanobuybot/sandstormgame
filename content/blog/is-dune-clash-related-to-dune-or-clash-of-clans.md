@@ -5,6 +5,7 @@ description: No. Dune Clash is an original indie strategy game by Sandstorm Game
 category: basics
 order: 4
 date: 2026-11-25
+updated: 2026-12-03
 cover: sprites worm b-citadel-8
 coverAlt: The Sandmaw worm beside a top-level Citadel
 related: what-is-dune-clash, sand-worms-in-games-and-fiction, games-like-clash-of-clans-dune-clash
@@ -18,7 +19,7 @@ The rest of this page explains why people ask, what is and is not similar, and w
 
 ## What Dune Clash is
 
-A free build-and-raid strategy game for iPhone and web browsers, with Android in testing. You build a base on a desert planet, pump oil, cut crashed spaceships into scrap, and raid other players in three-minute battles while a giant worm called the Sandmaw hunts your ground troops. [The full description is here](/blog/what-is-dune-clash/).
+A free build-and-raid strategy game for iPhone, Android and web browsers. You build a base on a desert planet, pump oil, cut crashed spaceships into scrap, and raid other players in three-minute battles while a giant worm called the Sandmaw hunts your ground troops. [The full description is here](/blog/what-is-dune-clash/).
 
 It came out on the App Store on 24 November 2026. Before 18 November 2026 it was called "Dune of Clash" during testing, which is why the web version still lives at an address with that name in it.
 

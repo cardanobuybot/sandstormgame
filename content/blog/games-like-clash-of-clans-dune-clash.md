@@ -5,6 +5,7 @@ description: Looking for a game like Clash of Clans? An honest look at what Dune
 category: basics
 order: 5
 date: 2026-11-25
+updated: 2026-12-03
 cover: screen 1 u-bulwark
 coverAlt: A Dune Clash base on a phone screen next to a Bulwark tank
 related: what-is-dune-clash, how-to-choose-a-base-building-game, is-dune-clash-related-to-dune-or-clash-of-clans
@@ -60,7 +61,6 @@ It would be easy to leave this part out. Here it is anyway.
 - **Far fewer players.** The game came out in November 2026. While the player pool is small, some of the bases you raid are copies of real bases whose owners lose nothing (labelled "Echo") or computer-built bases (labelled "Outpost").
 - **Less content.** {{n:buildingCount}} buildings, {{n:unitCount}} units, {{n:citadelMax}} Citadel levels. A game that has been growing for more than a decade has much more of everything.
 - **English only**, for now.
-- **Android is still in testing.** iPhone and the browser version are open to everyone.
 
 ## Side by side
 

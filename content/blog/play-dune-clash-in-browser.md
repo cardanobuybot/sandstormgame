@@ -5,6 +5,7 @@ description: Dune Clash runs in a web browser on phones and computers with no do
 category: help
 order: 2
 date: 2026-11-25
+updated: 2026-12-03
 cover: shot new-base
 coverAlt: A new Dune Clash base as it appears in the browser version
 related: how-to-download-dune-clash, save-and-transfer-your-base, dune-clash-beginners-guide
@@ -25,7 +26,6 @@ There is no sign-up, no e-mail address and no password. The game creates a guest
 ## Who the browser version is for
 
 - **Anyone who wants to try before installing.** Twenty minutes in a tab will tell you whether you like the game.
-- **Android players**, while the Android app is still in closed testing.
 - **Players in the European Union**, where the game is not in the App Store yet.
 - **People at a computer.** A mouse works where a finger would: click to select, click and hold to land a stream of troops, drag to move around the map.
 

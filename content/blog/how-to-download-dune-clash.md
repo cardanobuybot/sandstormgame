@@ -1,10 +1,11 @@
 ---
 title: How to Download Dune Clash on iPhone, Android and the Web
 short: How to download Dune Clash
-description: Where to get Dune Clash: the official App Store link for iPhone, the status of the Android version, and how to play in a browser with nothing to install.
+description: Where to get Dune Clash: the official App Store link for iPhone, the Google Play link for Android, and how to play in a browser with nothing to install.
 category: help
 order: 1
 date: 2026-11-25
+updated: 2026-12-03
 cover: screen 1
 coverAlt: Dune Clash running on a phone
 related: play-dune-clash-in-browser, save-and-transfer-your-base, dune-clash-beginners-guide
@@ -18,8 +19,8 @@ Dune Clash is free. There are three ways to play it, and this page says exactly 
 
 | | iPhone | Android | Web browser |
 | --- | --- | --- | --- |
-| Status | Out now | In closed testing | Out now |
-| Where | App Store | Google Play, soon | dune-of-clash.vercel.app |
+| Status | Out now | Out now | Out now |
+| Where | App Store | Google Play | dune-of-clash.vercel.app |
 | Price | Free | Free | Free |
 | Needs | iOS 15.0 or later | Android 7.0 or later | Any modern browser |
 | Crystal packs for sale | Yes, optional | Yes, optional | No |
@@ -45,13 +46,15 @@ Until that is finished, players in the EU can use the browser version below. It 
 
 ## Android
 
-The Android version is in **closed testing** on Google Play. That is a step Google requires of new developers before a public release. It is not open to everyone yet.
+1. Open the **[Dune Clash page on Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash)**, or search Google Play for "Dune Clash".
+2. Tap **Install**.
+3. Open the game. As on iPhone, it starts at once: no account, no e-mail address, no password.
 
-When it opens, the button on [our Dune Clash page](/dune-clash/) will turn into a Google Play link.
+The game needs Android 7.0 or later. It opened to everyone on Google Play on 3 December 2026, after the closed test Google asks of new developers.
 
 **Please do not install "Dune Clash" from anywhere else.** We do not publish APK files, and we have not given the game to any other store or download site. A file offered under our name outside Google Play did not come from us.
 
-In the meantime, the browser version runs well in Chrome on Android.
+If you would rather not install anything, the browser version also runs well in Chrome on Android.
 
 ## Web browser
 

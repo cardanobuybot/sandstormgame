@@ -5,6 +5,7 @@ description: Base-building games ask for months of your time. Seven questions to
 category: stories
 order: 3
 date: 2026-11-25
+updated: 2026-12-03
 cover: sprites b-barracks-8 b-motor-6 b-rotor-5
 coverAlt: A barracks, a motor works and a rotor pad
 related: games-like-clash-of-clans-dune-clash, free-to-play-guide, is-dune-clash-safe-for-kids-parents-guide
@@ -98,7 +99,7 @@ Copy this and fill it in for any game you are considering.
 | Solo or group? | Whichever you want | Solo; no clans yet |
 | Attention | No ad-for-reward loop | No ads, no notifications |
 | Leaving | Delete and transfer in the menu | Both |
-| What is missing? | The game should tell you | Clans, chat, other languages; Android is still in testing |
+| What is missing? | The game should tell you | Clans, chat, other languages |
 
 ## One more test: try it for free, with nothing installed
 

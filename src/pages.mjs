@@ -151,7 +151,7 @@ ${storeButtons()}
   return {
     path: '/', current: '/', image: '/og/default.jpg',
     title: 'Sandstorm Game: the indie studio behind Dune Clash',
-    description: 'Sandstorm Game is an independent game studio. Our first game, Dune Clash, is a free desert build-and-raid strategy game for iPhone and browsers, with Android coming soon.',
+    description: `Sandstorm Game is an independent game studio. Our first game, Dune Clash, is a free desert build-and-raid strategy game for ${game.googlePlay.status === 'live' ? 'iPhone, Android and browsers' : 'iPhone and browsers, with Android coming soon'}.`,
     body, ld: [orgLd(), websiteLd()],
   };
 }

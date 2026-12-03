@@ -25,7 +25,7 @@ export const game = {
   genre: ['Strategy', 'Base building', 'Build and raid'],
   released: '2026-11-24',
   /** Versions the numbers on the site were taken from (data/dune-clash/*.json is a copy of the game's balance files). */
-  version: { ios: '1.0.1', android: '0.1.20', data: '2026-11-25' },
+  version: { ios: '1.0.1', android: '0.1.21', data: '2026-11-25' },
   price: 'Free, with optional in-app purchases',
   language: 'English',
   ages: '13 and up',
@@ -43,8 +43,9 @@ export const game = {
     note: 'Not in the App Store of EU countries yet',
   },
   googlePlay: {
-    /** 'soon' until the game leaves closed testing; then set to 'live' and the buttons become links. */
-    status: 'soon',
+    /** 'live' since 3 December 2026, when the game left closed testing ('soon' turns the buttons back into "coming soon"). */
+    status: 'live',
+    released: '2026-12-03',
     url: 'https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash',
     requires: 'Android 7.0 or later',
   },

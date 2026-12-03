@@ -5,6 +5,7 @@ description: Short answers to the 30 most common questions about Dune Clash: whe
 category: help
 order: 5
 date: 2026-11-25
+updated: 2026-12-03
 cover: sprites worm u-flyer b-turret-5
 coverAlt: The Sandmaw, a Flyer and a Turret
 related: what-is-dune-clash, dune-clash-beginners-guide, how-to-download-dune-clash
@@ -39,11 +40,11 @@ It is rated 9+ on the App Store, and we make it for players of 13 and up. It has
 
 ### Where can I download Dune Clash?
 
-On iPhone, from the App Store. On any device, you can play in a web browser with nothing to install. The Android version is in closed testing and not yet public. [All the official links](/blog/how-to-download-dune-clash/).
+On iPhone from the App Store, on Android from Google Play. On any device, you can also play in a web browser with nothing to install. [All the official links](/blog/how-to-download-dune-clash/).
 
 ### Is Dune Clash on Android?
 
-Not publicly yet. The Android version is in closed testing on Google Play. Until it opens, Android players can use the browser version, which is the same game. Do not install files offered under our name on other sites: we publish none.
+Yes. Dune Clash is on [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash) for Android 7.0 or later; search for "Dune Clash". Do not install files offered under our name on other sites: we publish none.
 
 ### Why can I not find Dune Clash in the App Store in my country?
 
