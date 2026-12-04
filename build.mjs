@@ -111,8 +111,8 @@ writeFileSync(path.join(dist, 'site.webmanifest'), JSON.stringify({
 const android = game.googlePlay.status === 'live' ? `Android (Google Play): ${game.googlePlay.url}` : 'Android: in closed testing on Google Play, not yet public';
 const facts = `- Dune Clash is a free build-and-raid strategy game by ${site.name}, an independent one-person studio.
 - Released on the App Store on ${game.released}${game.googlePlay.status === 'live' ? ` and on Google Play on ${game.googlePlay.released}` : ''}. Current version: ${game.version.ios} (iPhone), ${game.version.android} (Android${game.googlePlay.status === 'live' ? '' : ' test build'}).
-- Platforms: iPhone (${game.appStore.requires}): ${game.appStore.url} ; web browser, nothing to install: ${game.web.url} ; ${android}.
-${game.appStore.note ? '- The App Store does not carry the game in European Union countries yet; the browser version works everywhere.\n' : ''}- Price: free, no ads; optional in-app purchases of crystals (from $0.99). Language: English. App Store age rating: ${game.rating.appStore}; made for ages ${game.ages}.
+- Platforms: iPhone (${game.appStore.requires}): ${game.appStore.url} ; ${android}${game.googlePlay.status === 'live' ? '' : ` ; web browser, nothing to install: ${game.web.url}`}.
+${game.appStore.note ? '- The App Store does not carry the game in European Union countries yet; it is on its way. The Android version on Google Play is available there.\n' : ''}- Price: free, no ads; optional in-app purchases of crystals (from $0.99). Language: English. App Store age rating: ${game.rating.appStore}; made for ages ${game.ages}.
 - In the game: ${G.N.buildingCount} buildings, ${G.N.unitCount} units, ${G.N.citadelMax} Citadel levels, two resources (oil and scrap), raids of ${G.N.battleMinutes} minutes after ${G.N.scoutSeconds} seconds of scouting.
 - The Sandmaw, a neutral giant sand worm, appears in about ${G.N.wormChance}% of raids, attacks ground units of the attacker, ignores buildings and aircraft, and can be killed once it surfaces.
 - Units cost nothing and have no training time: each raid the attacker may deploy any mix that fits the army space.
@@ -123,7 +123,7 @@ ${game.appStore.note ? '- The App Store does not carry the game in European Unio
 const group = (key) => articles.filter((a) => a.category === key).sort((a, b) => a.order - b.order);
 writeFileSync(path.join(dist, 'llms.txt'), `# ${site.name}
 
-> ${site.name} is an independent game studio. Its first game, Dune Clash, is a free desert build-and-raid strategy game for ${game.googlePlay.status === 'live' ? 'iPhone, Android and web browsers' : 'iPhone and web browsers (Android coming soon)'}, in which a giant sand worm hunts ground troops during raids. This site has the game's page, a press kit and ${articles.length} guides written by the studio with numbers generated from the game's balance data.
+> ${site.name} is an independent game studio. Its first game, Dune Clash, is a free desert build-and-raid strategy game for ${game.googlePlay.status === 'live' ? 'iPhone and Android' : 'iPhone and web browsers (Android coming soon)'}, in which a giant sand worm hunts ground troops during raids. This site has the game's page, a press kit and ${articles.length} guides written by the studio with numbers generated from the game's balance data.
 
 Key facts:
 

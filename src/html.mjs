@@ -40,14 +40,14 @@ export const gameLd = () => ({
   image: [abs('/img/dc/icon-512.png'), abs('/og/dune-clash.jpg')],
   screenshot: [1, 2, 3, 4, 5].map((n) => abs(`/img/dc/screen-${n}.webp`)),
   genre: game.genre, applicationCategory: 'GameApplication', applicationSubCategory: 'Strategy',
-  gamePlatform: ['iOS', 'Web browser', ...(game.googlePlay.status === 'live' ? ['Android'] : [])],
+  gamePlatform: ['iOS', ...(game.googlePlay.status === 'live' ? ['Android'] : ['Web browser'])],
   operatingSystem: game.googlePlay.status === 'live' ? `${game.appStore.requires}; ${game.googlePlay.requires}` : game.appStore.requires,
   inLanguage: site.lang, datePublished: game.released, softwareVersion: game.version.ios,
   playMode: 'MultiPlayer', isAccessibleForFree: true, contentRating: `App Store ${game.rating.appStore}${game.googlePlay.status === 'live' ? `; Google Play ${game.rating.googlePlay}` : ''}`,
   author: { '@id': ORG }, publisher: { '@id': ORG },
   offers: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : [])].map((url) => ({ '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url })),
   installUrl: game.appStore.url,
-  sameAs: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : []), game.web.url],
+  sameAs: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : [game.web.url])],
 });
 
 export const crumbsLd = (items) => ({
@@ -74,20 +74,23 @@ const ld = (items) => items.length
 
 // ---------- shared pieces ----------
 
-/** Where to get the game. The Android button turns into a link when site.config says the game is live on Google Play. */
+/**
+ * Where to get the game: the official App Store and Google Play badges (public/badges: Apple's and Google's own artwork,
+ * their CSS moved into SVG attributes so the site's CSP cannot touch them; pixel for pixel the same).
+ * Apple asks for its badge first in a row of store badges, Google for its badge at least as large: both are one height.
+ */
 export function storeButtons() {
   const android = game.googlePlay.status === 'live'
-    ? `<a class="btn" href="${game.googlePlay.url}" rel="noopener">Get it for Android<small>Google Play, free</small></a>`
+    ? `<a class="badge" href="${game.googlePlay.url}" rel="noopener"><img src="${ver('/badges/google-play.svg')}" alt="Get it on Google Play" width="239" height="71"></a>`
     : `<span class="btn btn-off">Android<small>Coming soon to Google Play</small></span>`;
-  return `<div class="buttons">
-<a class="btn btn-go" href="${game.appStore.url}" rel="noopener">Download for iPhone<small>App Store, free</small></a>
-<a class="btn btn-sun" href="${game.web.url}" rel="noopener">Play in your browser<small>Nothing to install</small></a>
+  return `<div class="buttons badges">
+<a class="badge" href="${game.appStore.url}" rel="noopener"><img src="${ver('/badges/app-store.svg')}" alt="Download on the App Store" width="120" height="40"></a>
 ${android}
 </div>`;
 }
 
 export function cta(heading = 'Play Dune Clash') {
-  const where = game.googlePlay.status === 'live' ? 'Free on iPhone, Android and in your browser.' : 'Free on iPhone and in your browser. Android is on the way.';
+  const where = game.googlePlay.status === 'live' ? 'Free on iPhone and Android.' : 'Free on iPhone and in your browser. Android is on the way.';
   return `<aside class="cta" aria-label="Get Dune Clash">
 <img src="/img/dc/icon-256.webp" alt="" width="72" height="72" loading="lazy" decoding="async">
 <div><h2>${esc(heading)}</h2><p>${where} No ads.</p></div>
@@ -115,12 +118,12 @@ function footer(year) {
 </svg>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
-<div><h2>${site.name}</h2><p>An independent, one-person game studio. Our first game, Dune Clash, is a desert build-and-raid strategy game for phones and browsers.</p>
+<div><h2>${site.name}</h2><p>An independent, one-person game studio. Our first game, Dune Clash, is a desert build-and-raid strategy game for iPhone and Android.</p>
 <p>Say hello: <a href="mailto:${site.email}">${site.email}</a></p></div>
 <div><h2>Dune Clash</h2><ul>
 <li><a href="/dune-clash/">About the game</a></li>
 <li><a href="${game.appStore.url}" rel="noopener">Download for iPhone</a></li>
-<li><a href="${game.web.url}" rel="noopener">Play in your browser</a></li>
+${game.googlePlay.status === 'live' ? `<li><a href="${game.googlePlay.url}" rel="noopener">Download for Android</a></li>` : `<li><a href="${game.web.url}" rel="noopener">Play in your browser</a></li>`}
 <li><a href="/blog/">Guides and stories</a></li>
 <li><a href="${game.support}" rel="noopener">Player support</a></li>
 </ul></div>
@@ -131,7 +134,7 @@ function footer(year) {
 <li><a href="/feed.xml">RSS feed</a></li>
 </ul></div>
 </div>
-<p class="small">${esc(disclaimer)} App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
+<p class="small">${esc(disclaimer)} Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
 <p class="small">© ${year} ${site.name}</p>
 </div></footer>`;
 }
