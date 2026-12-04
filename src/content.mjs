@@ -123,7 +123,9 @@ const SHORTCODES = {
     return `<figure class="figure-art"><img src="/img/dc/keyart-1280.webp" srcset="/img/dc/keyart-800.webp 800w, /img/dc/keyart-1280.webp 1280w" sizes="(max-width: 720px) 100vw, 672px" alt="${esc(rest ?? 'Dune Clash key art: the Sandmaw rises behind a walled desert base')}" width="1280" height="720" loading="lazy" decoding="async">${rest ? `<figcaption>${esc(rest)}</figcaption>` : ''}</figure>`;
   },
   cta: (arg, rest, mode) => {
-    if (mode === 'md') return `Play Dune Clash: [iPhone (App Store)](${game.appStore.url}) or [in your browser](${game.web.url}).`;
+    if (mode === 'md') return game.googlePlay.status === 'live'
+      ? `Play Dune Clash: [iPhone (App Store)](${game.appStore.url}) or [Android (Google Play)](${game.googlePlay.url}).`
+      : `Play Dune Clash: [iPhone (App Store)](${game.appStore.url}) or [in your browser](${game.web.url}).`;
     return cta(rest || undefined);
   },
 };

@@ -1,32 +1,32 @@
 ---
-title: How to Download Dune Clash on iPhone, Android and the Web
+title: How to Download Dune Clash on iPhone and Android
 short: How to download Dune Clash
-description: Where to get Dune Clash: the official App Store link for iPhone, the Google Play link for Android, and how to play in a browser with nothing to install.
+description: Where to get Dune Clash: the official App Store link for iPhone and the Google Play link for Android, what the game needs and how to keep your base safe.
 category: help
 order: 1
 date: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-04
 cover: screen 1
 coverAlt: Dune Clash running on a phone
-related: play-dune-clash-in-browser, save-and-transfer-your-base, dune-clash-beginners-guide
+related: save-and-transfer-your-base, dune-clash-beginners-guide, dune-clash-faq
 ---
 
-Dune Clash is free. There are three ways to play it, and this page says exactly where each one stands today, with the official links.
+Dune Clash is free on iPhone and Android. This page has the official links and says exactly where each version stands today.
 
 {{cta|Get Dune Clash}}
 
 ## At a glance
 
-| | iPhone | Android | Web browser |
-| --- | --- | --- | --- |
-| Status | Out now | Out now | Out now |
-| Where | App Store | Google Play | dune-of-clash.vercel.app |
-| Price | Free | Free | Free |
-| Needs | iOS 15.0 or later | Android 7.0 or later | Any modern browser |
-| Crystal packs for sale | Yes, optional | Yes, optional | No |
-| Save your base to | Game Center | Google | A transfer code |
+| | iPhone | Android |
+| --- | --- | --- |
+| Status | Out now | Out now |
+| Where | App Store | Google Play |
+| Price | Free | Free |
+| Needs | iOS 15.0 or later | Android 7.0 or later |
+| Crystal packs for sale | Yes, optional | Yes, optional |
+| Save your base to | Game Center | Google |
 
-All three connect to the same server. An iPhone player and a browser player raid each other; there is one world, not three.
+Both connect to the same server. An iPhone player and an Android player raid each other; there is one world, not two.
 
 ## iPhone
 
@@ -42,7 +42,7 @@ The download is small, well under 20 MB. The game needs iOS 15.0 or later and is
 
 At the moment the game is **not listed in the App Store of European Union countries**. EU law asks app developers to have their trader details verified before an app can be offered there. Ours were sent in before the release and Apple is still checking them. Nothing is wrong with your phone or your account.
 
-Until that is finished, players in the EU can use the browser version below. It is the same game on the same server, and when the App Store listing opens you can move your base into the app with a transfer code.
+Until that is finished, the iPhone version cannot be installed in the EU. As soon as Apple is done, the game appears in the App Store there; nothing needs to change on your phone. The Android version on Google Play is available in the EU already.
 
 ## Android
 
@@ -54,19 +54,11 @@ The game needs Android 7.0 or later. It opened to everyone on Google Play on 3 D
 
 **Please do not install "Dune Clash" from anywhere else.** We do not publish APK files, and we have not given the game to any other store or download site. A file offered under our name outside Google Play did not come from us.
 
-If you would rather not install anything, the browser version also runs well in Chrome on Android.
-
-## Web browser
-
-Open **[dune-of-clash.vercel.app](https://dune-of-clash.vercel.app/)** on a phone, tablet or computer. That is all: the game loads and you are playing.
-
-It is the full game, with the same bases, raids and players. Two things differ: there is no shop, and your base is remembered by that browser, so read the note on saving below. More in [playing Dune Clash in your browser](/blog/play-dune-clash-in-browser/).
-
 ## What it costs
 
-Nothing. The game is free on every platform and has no adverts.
+Nothing. The game is free on iPhone and Android and has no adverts.
 
-The iPhone and Android apps sell optional packs of crystals, from US $0.99 to US $49.99, shown in your local currency. Crystals shorten waiting times; they do not unlock anything a free player cannot get. The browser version sells nothing. Details in the [crystals guide](/blog/dune-clash-crystals-guide/).
+The iPhone and Android apps sell optional packs of crystals, from US $0.99 to US $49.99, shown in your local currency. Crystals shorten waiting times; they do not unlock anything a free player cannot get. Details in the [crystals guide](/blog/dune-clash-crystals-guide/).
 
 ## What you need
 
@@ -76,11 +68,11 @@ The iPhone and Android apps sell optional packs of crystals, from US $0.99 to US
 
 ## Before you play for long: save your base
 
-The game makes a guest account for you on the device you start on. That is convenient, and it has one catch: until you save it, **the base exists only on that phone or in that browser**.
+The game makes a guest account for you on the device you start on. That is convenient, and it has one catch: until you save it, **the base exists only on that phone**.
 
 - On iPhone: menu ☰, **Save progress with Game Center**.
 - On Android: menu ☰, **Save progress with Google**.
-- In a browser: move the base to a phone with ☰, **Show code**.
+- To move it to a phone with the other system: ☰, **Show code** on the old phone, **Enter code** on the new one.
 
 It takes a minute. The steps are in [how to save and move your base](/blog/save-and-transfer-your-base/).
 

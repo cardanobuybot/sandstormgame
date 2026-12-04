@@ -5,6 +5,7 @@ description: The ten most common beginner mistakes in Dune Clash, from idle buil
 category: basics
 order: 3
 date: 2026-11-25
+updated: 2026-12-04
 cover: sprites b-collector-1 worm u-infantry
 coverAlt: A pumpjack, the Sandmaw and an Infantry soldier
 related: dune-clash-beginners-guide, how-to-beat-the-sandmaw, save-and-transfer-your-base
@@ -68,9 +69,9 @@ The game gives you {{n:startCrystals}} crystals and Gus shows you the **Finish n
 
 ## 10. Not saving the base
 
-This one hurts the most. Your base is stored on our server, but the key to it lives on your device. A broken phone or a cleared browser means a lost base, unless you saved it.
+This one hurts the most. Your base is stored on our server, but the key to it lives on your device. A broken, lost or reset phone means a lost base, unless you saved it.
 
-**Do this instead:** open ☰ today. On iPhone tap **Save progress with Game Center**; on Android, **Save progress with Google**. In a browser, use **Show code** to move the base to a phone. It takes a minute: [the full instructions are here](/blog/save-and-transfer-your-base/).
+**Do this instead:** open ☰ today. On iPhone tap **Save progress with Game Center**; on Android, **Save progress with Google**. It takes a minute: [the full instructions are here](/blog/save-and-transfer-your-base/).
 
 ## A bonus mistake: never watching your defense replays
 

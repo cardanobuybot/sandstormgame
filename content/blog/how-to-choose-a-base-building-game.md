@@ -5,7 +5,7 @@ description: Base-building games ask for months of your time. Seven questions to
 category: stories
 order: 3
 date: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-04
 cover: sprites b-barracks-8 b-motor-6 b-rotor-5
 coverAlt: A barracks, a motor works and a rotor pad
 related: games-like-clash-of-clans-dune-clash, free-to-play-guide, is-dune-clash-safe-for-kids-parents-guide
@@ -101,6 +101,6 @@ Copy this and fill it in for any game you are considering.
 | Leaving | Delete and transfer in the menu | Both |
 | What is missing? | The game should tell you | Clans, chat, other languages |
 
-## One more test: try it for free, with nothing installed
+## One more test: try it for free
 
-The best check is twenty minutes of play before you commit. Dune Clash runs in a web browser with no account and no download, so that test costs nothing: [play Dune Clash in your browser](/blog/play-dune-clash-in-browser/). For a comparison with the best-known game of the genre, see [how Dune Clash compares with Clash of Clans](/blog/games-like-clash-of-clans-dune-clash/).
+The best check is twenty minutes of play before you commit. Dune Clash is free and asks for no account, so that test costs nothing: [how to download Dune Clash](/blog/how-to-download-dune-clash/). For a comparison with the best-known game of the genre, see [how Dune Clash compares with Clash of Clans](/blog/games-like-clash-of-clans-dune-clash/).

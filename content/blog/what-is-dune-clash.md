@@ -1,24 +1,24 @@
 ---
 title: What Is Dune Clash? The Desert Build-and-Raid Game Explained
 short: What is Dune Clash?
-description: Dune Clash is a free strategy game for iPhone, Android and browsers. Build a desert base, raid other players for oil and scrap, and survive a giant sand worm.
+description: Dune Clash is a free strategy game for iPhone and Android. Build a desert base, raid other players for oil and scrap, and survive a giant sand worm.
 category: basics
 order: 1
 date: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-04
 cover: keyart
 coverAlt: A giant sand worm rises against the sun behind a walled desert base
 related: dune-clash-beginners-guide, is-dune-clash-related-to-dune-or-clash-of-clans, how-to-download-dune-clash
 ---
 
-Dune Clash is a free strategy game for phones and browsers. You build a base on a desert planet, defend it, and raid other players' bases for their oil and scrap. A raid lasts {{n:battleMinutes}} minutes. In about half of them a giant sand worm turns up and eats whatever is walking on open ground.
+Dune Clash is a free strategy game for iPhone and Android. You build a base on a desert planet, defend it, and raid other players' bases for their oil and scrap. A raid lasts {{n:battleMinutes}} minutes. In about half of them a giant sand worm turns up and eats whatever is walking on open ground.
 
 That is the whole game in four sentences. The rest of this page fills in the details: what you build, how a raid goes, what the worm does, what it costs, and where to get it.
 
 ## The short version
 
 - **Kind of game:** build-and-raid strategy. You grow a base over days and weeks and fight short battles against other players' bases.
-- **Where:** iPhone (App Store), Android (Google Play) and any web browser.
+- **Where:** iPhone (App Store) and Android (Google Play).
 - **Price:** free, no ads. You can buy crystals to speed things up, and you also earn them by playing.
 - **Size of the game:** {{n:buildingCount}} buildings, {{n:unitCount}} units, {{n:citadelMax}} Citadel levels, two resources.
 - **Who makes it:** Sandstorm Game, an independent one-person studio.
@@ -74,12 +74,11 @@ Dune Clash is a new game from a very small studio, and some things you may expec
 
 ## What it costs
 
-Nothing to download and nothing to play. Crystals, the premium currency, finish a build at once or top up missing oil and scrap. You get {{n:startCrystals}} to start, more for each Citadel level and {{n:dailyCrystals}} for your first won raid every day. Packs of crystals are sold in the game from $0.99. The [crystals guide](/blog/dune-clash-crystals-guide/) lists every price.
+The game costs nothing to download or to play. Crystals, the premium currency, finish a build at once or top up missing oil and scrap. You get {{n:startCrystals}} to start, more for each Citadel level and {{n:dailyCrystals}} for your first won raid every day. Packs of crystals are sold in the game from $0.99. The [crystals guide](/blog/dune-clash-crystals-guide/) lists every price.
 
 ## Where to play
 
-- **iPhone:** on the App Store, for iOS 15 or later. The game has not reached the stores of EU countries yet.
-- **Any browser:** the full game runs on the web with nothing to install, on a phone or a computer.
-- **Android:** on Google Play, for Android 7.0 or later.
+- **iPhone:** on the App Store, for iOS 15 or later. The game has not reached the App Store in EU countries yet.
+- **Android:** on Google Play, for Android 7.0 or later, in the EU as well.
 
 Details, links and what to do if the store says "not available" are in [how to download Dune Clash](/blog/how-to-download-dune-clash/). And no, the game is not connected to the Dune films or to Clash of Clans: [here is the story behind the name](/blog/is-dune-clash-related-to-dune-or-clash-of-clans/).

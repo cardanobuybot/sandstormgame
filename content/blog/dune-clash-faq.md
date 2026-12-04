@@ -5,7 +5,7 @@ description: Short answers to the 30 most common questions about Dune Clash: whe
 category: help
 order: 5
 date: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-04
 cover: sprites worm u-flyer b-turret-5
 coverAlt: The Sandmaw, a Flyer and a Turret
 related: what-is-dune-clash, dune-clash-beginners-guide, how-to-download-dune-clash
@@ -40,7 +40,7 @@ It is rated 9+ on the App Store, and we make it for players of 13 and up. It has
 
 ### Where can I download Dune Clash?
 
-On iPhone from the App Store, on Android from Google Play. On any device, you can also play in a web browser with nothing to install. [All the official links](/blog/how-to-download-dune-clash/).
+On iPhone from the App Store, on Android from Google Play. Both are free. [All the official links](/blog/how-to-download-dune-clash/).
 
 ### Is Dune Clash on Android?
 
@@ -48,11 +48,11 @@ Yes. Dune Clash is on [Google Play](https://play.google.com/store/apps/details?i
 
 ### Why can I not find Dune Clash in the App Store in my country?
 
-The game is not listed in the App Store of European Union countries yet, while Apple finishes checking the developer's trader details as EU law requires. Elsewhere, search for "Dune Clash". EU players can use the browser version in the meantime.
+The game is not listed in the App Store of European Union countries yet, while Apple finishes checking the developer's trader details as EU law requires. Elsewhere, search for "Dune Clash". On Android, Google Play has the game in the EU as well.
 
-### Can I play Dune Clash on a computer?
+### How much space does Dune Clash need?
 
-Yes, in a web browser, with a mouse. There is no separate program to install. [How the browser version works](/blog/play-dune-clash-in-browser/).
+Very little: the download is well under 20 MB on iPhone and on Android. [Where to get it](/blog/how-to-download-dune-clash/).
 
 ### Does Dune Clash work offline?
 
@@ -70,11 +70,11 @@ No. The game creates a guest account on your device the first time you open it. 
 
 ### How do I save my progress?
 
-Open the menu ☰ and tap Save progress with Game Center on iPhone, or Save progress with Google on Android. In a browser, move the base to another device with a transfer code. [Step by step](/blog/save-and-transfer-your-base/).
+Open the menu ☰ and tap Save progress with Game Center on iPhone, or Save progress with Google on Android. [Step by step](/blog/save-and-transfer-your-base/).
 
 ### How do I move my base to a new phone?
 
-If it is saved to Game Center or Google, tap the same button on the new phone and load it. Between iPhone, Android and the browser, use a one-time transfer code: ☰, Show code on the old device, ☰, Enter code on the new one.
+If it is saved to Game Center or Google, tap the same button on the new phone and load it. Between iPhone and Android, use a one-time transfer code: ☰, Show code on the old device, ☰, Enter code on the new one.
 
 ### How do I delete my account?
 
@@ -144,4 +144,4 @@ Results cannot be faked. Your device sends only the list of troops you landed, a
 
 ### What can I buy, and do I have to?
 
-Only crystals, in packs from US $0.99 to US $49.99, in the iPhone and Android apps. They finish timers and top up oil or scrap. You never have to buy any: everything in the game can be earned by playing, and the browser version sells nothing. [The free-to-play guide](/blog/free-to-play-guide/).
+Only crystals, in packs from US $0.99 to US $49.99, in the iPhone and Android apps. They finish timers and top up oil or scrap. You never have to buy any: everything in the game can be earned by playing. [The free-to-play guide](/blog/free-to-play-guide/).

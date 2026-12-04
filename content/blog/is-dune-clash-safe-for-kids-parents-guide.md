@@ -5,6 +5,7 @@ description: What parents should know about Dune Clash: age rating, content, con
 category: help
 order: 4
 date: 2026-11-25
+updated: 2026-12-04
 cover: sprites b-citadel-4 u-infantry
 coverAlt: A Citadel and an Infantry soldier from Dune Clash
 related: dune-clash-crystals-guide, save-and-transfer-your-base, fair-play-server-replays-anti-cheat
@@ -64,7 +65,6 @@ The game is free and has no adverts.
 It sells one thing: **crystals**, in five packs from US $0.99 to US $49.99 (shown in your local currency). Crystals shorten waiting times. They do not unlock anything that cannot be earned by playing, and the game hands out a modest number for free.
 
 - Purchases exist only in the **iPhone and Android apps** and always go through Apple or Google. The game never asks for card details.
-- The **browser version sells nothing**.
 - There are **no loot boxes** or other purchases with random contents. A pack always contains exactly the stated number of crystals.
 - Purchases are final, apart from the refund rules of Apple and Google.
 
@@ -119,7 +119,7 @@ We will not call a raiding game educational. But it does reward things worth pra
 - **9 to 12:** the App Store rating allows it, but the game is not directed at children under 13, so this one is your call. If you say yes, switch purchases off first and help choose the commander name.
 - **13 and up:** this is who we make it for.
 
-If you would like to see it before deciding, the game runs in a web browser with nothing to install and nothing to buy: [play Dune Clash in your browser](/blog/play-dune-clash-in-browser/). Twenty minutes will show you everything described here.
+If you would like to see it before deciding, install it on your own phone first: it is free, and nothing has to be bought. [How to download Dune Clash](/blog/how-to-download-dune-clash/). Twenty minutes will show you everything described here.
 
 ## Contact
 

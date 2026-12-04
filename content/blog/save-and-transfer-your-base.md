@@ -1,13 +1,14 @@
 ---
 title: How to Save Your Dune Clash Base and Move It to a New Phone
 short: Save and move your base
-description: Save your Dune Clash base with Game Center or Google, move it between iPhone, Android and the browser with a one-time code, and what to do with a new phone.
+description: Save your Dune Clash base with Game Center or Google, move it between iPhone and Android with a one-time code, and what to do with a new phone.
 category: help
 order: 3
 date: 2026-11-25
+updated: 2026-12-04
 cover: shot code
 coverAlt: The transfer code window in Dune Clash
-related: how-to-download-dune-clash, play-dune-clash-in-browser, dune-clash-faq
+related: how-to-download-dune-clash, dune-clash-faq, dune-clash-beginners-guide
 ---
 
 Dune Clash never asks you to sign up. You open it and play, as a guest. That is pleasant on day one and risky on day thirty: a guest base belongs to one device. This page shows how to make it safe, in about a minute.
@@ -16,7 +17,7 @@ Dune Clash never asks you to sign up. You open it and play, as a guest. That is 
 
 Your base itself is kept on the game's server. What your device keeps is the **key**: a random identifier, created on first launch, that says "this base is mine".
 
-- Lose the device, reset it, delete the game or clear the browser's data, and the key is gone. The base is still on the server, but nothing can open it.
+- Lose the device, reset it or delete the game, and the key is gone. The base is still on the server, but nothing can open it.
 - **Saving** means tying the base to something that outlives the device: your Game Center account, your Google account, or a second device.
 
 The menu tells you where you stand. Tap ☰ on your base. If it says "Your base is only on this iPhone" and the ☰ button carries a dot, you have not saved yet.
@@ -44,7 +45,7 @@ The game keeps only an ID number for your account, so that it can find your base
 
 ## Any device to any device: the transfer code
 
-Game Center lives on Apple devices and Google saving in the Android app. To cross between them, or to move a base out of a web browser, use a transfer code. It works between **iPhone, Android and the browser, in any direction**.
+Game Center lives on Apple devices and Google saving in the Android app. To cross between them, use a transfer code. It works between **iPhone and Android, in both directions**.
 
 {{shot:code|A transfer code: twelve characters, valid once, for 15 minutes.}}
 
@@ -78,16 +79,14 @@ Whoever types the code gets your base. All of it, for good. Nobody from Sandstor
 
 **I am switching from iPhone to Android, or the other way.** Use a transfer code while you still have the old phone. Then save with Google or Game Center on the new one.
 
-**I started in a browser and now have the app.** Show code in the browser, Enter code in the app, then save in the app. Your base keeps working in the browser as well.
+**I started in a browser and now have the app.** Show code in the browser, Enter code in the app, then save in the app.
 
 **I want to play on my phone and my tablet.** Move the base with a code. Both devices then open the same base. Play on one at a time.
-
-**I play in a browser and have no phone app.** Open the game in a second browser, or on a second device, and move the base there with a code. Now two places hold the key. See [playing in your browser](/blog/play-dune-clash-in-browser/).
 
 **My phone was lost or broken.**
 
 - If you had saved with Game Center or Google: install the game on the new phone, tap the save button with the same account, and load the base.
-- If the base is also open on another device or browser: make a code there.
+- If the base is also open on another device: make a code there.
 - If neither: we are sorry, but the base cannot be recovered. With no account and no second key, nothing connects you to it. That is the price of a game that asks for no e-mail address, and the reason this page exists.
 
 **I started a new base by accident and want my old one.** If the old one was saved, tap **Save progress with Game Center** (or **Google**) with the same account. The game finds the saved base and offers to load it.
@@ -106,7 +105,6 @@ If you cannot open the game, write to the address on the [support page](https://
 
 1. Tap ☰. Is there a dot on the button, or a line saying your base is only on this device?
 2. If yes, tap **Save progress with Game Center** or **Save progress with Google**.
-3. In a browser, put the base on a second device with **Show code**.
-4. Tell nobody your codes.
+3. Tell nobody your codes.
 
 That is all. Now your base survives your phone. Back to [the game](/dune-clash/), or on to the [FAQ](/blog/dune-clash-faq/).

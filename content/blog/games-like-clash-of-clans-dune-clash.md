@@ -5,7 +5,7 @@ description: Looking for a game like Clash of Clans? An honest look at what Dune
 category: basics
 order: 5
 date: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-04
 cover: screen 1 u-bulwark
 coverAlt: A Dune Clash base on a phone screen next to a Bulwark tank
 related: what-is-dune-clash, how-to-choose-a-base-building-game, is-dune-clash-related-to-dune-or-clash-of-clans
@@ -48,9 +48,9 @@ Oil pays for the Citadel, the economy, army buildings and research. Scrap pays f
 
 Your phone sends only the list of what you landed and where. The server plays the whole battle again and works out the stars and the loot itself. [How that stops cheating](/blog/fair-play-server-replays-anti-cheat/).
 
-### No ads, and a browser version
+### No ads
 
-There is not one advert in Dune Clash. The game earns money only from optional packs of crystals. And you can try it in a browser tab before you install anything.
+There is not one advert in Dune Clash. The game earns money only from optional packs of crystals.
 
 ## What it does not have
 
@@ -80,7 +80,6 @@ It would be easy to leave this part out. Here it is anyway.
 
 - You want the build-and-raid loop **without a huge time commitment**. All the building work in the game adds up to about {{n:buildDays}} days for one builder, and you have up to four. That is a few months of casual play, not a few years.
 - You like **picking an army to fit a base** more than collecting and levelling heroes.
-- You want something you can **try in a browser tab** before installing anything.
 - You enjoy being early in a small game and watching it grow.
 
 ## Who should wait
@@ -90,4 +89,4 @@ It would be easy to leave this part out. Here it is anyway.
 
 ## Try it
 
-It is free, and the browser version needs no download: [how to get Dune Clash](/blog/how-to-download-dune-clash/). If you want to compare more carefully before you start any game of this kind, we wrote a checklist: [7 things to check before you start a base-building game](/blog/how-to-choose-a-base-building-game/).
+It is free on iPhone and Android: [how to get Dune Clash](/blog/how-to-download-dune-clash/). If you want to compare more carefully before you start any game of this kind, we wrote a checklist: [7 things to check before you start a base-building game](/blog/how-to-choose-a-base-building-game/).

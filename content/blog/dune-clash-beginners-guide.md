@@ -5,6 +5,7 @@ description: New to Dune Clash? What to build first, how your first raid works, 
 category: basics
 order: 2
 date: 2026-11-25
+updated: 2026-12-04
 cover: shot new-base b-citadel-1
 coverAlt: A brand-new Dune Clash base next to a level 1 Citadel
 related: 10-beginner-mistakes, citadel-upgrade-guide, how-to-get-three-stars-attack-guide
@@ -79,7 +80,7 @@ Before you start it, get your Oil Tank to level 2: the Citadel and one level 1 t
 
 ## One thing to do today: save your base
 
-Your base lives in a guest account tied to the phone or browser you are playing on. Lose the phone or clear the browser, and the base is gone. On iPhone, open ☰ and tap **Save progress with Game Center**. In a browser, or to move to another phone, use a transfer code. Both take a minute: [how to save and move your base](/blog/save-and-transfer-your-base/).
+Your base lives in a guest account tied to the phone you are playing on. Lose the phone, and the base is gone. On iPhone, open ☰ and tap **Save progress with Game Center**; on Android, **Save progress with Google**. To move to another phone, use a transfer code. Both take a minute: [how to save and move your base](/blog/save-and-transfer-your-base/).
 
 ## What comes next
 

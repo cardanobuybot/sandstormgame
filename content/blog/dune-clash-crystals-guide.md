@@ -5,6 +5,7 @@ description: Where free crystals come from in Dune Clash, what finishing a job o
 category: guides
 order: 6
 date: 2026-11-25
+updated: 2026-12-04
 cover: shot crystals b-citadel-5
 coverAlt: The crystal window in Dune Clash next to a Citadel
 related: free-to-play-guide, citadel-upgrade-guide, is-dune-clash-safe-for-kids-parents-guide
@@ -62,7 +63,7 @@ Compare that with raiding. At Citadel 5 one good raid brings home around 20,000 
 
 {{table:crystal-packs}}
 
-Packs are sold only inside the iPhone app, through the App Store, and inside the Android app, through Google Play. The store shows the price in your own currency before you pay. **The browser version has no shop at all**: there, crystals come only from playing.
+Packs are sold only inside the iPhone app, through the App Store, and inside the Android app, through Google Play. The store shows the price in your own currency before you pay.
 
 Purchases are final apart from the store's own refund rules, and crystals cannot be turned back into money or moved to another account. The full rules are in the game's [Terms of Use](https://dune-of-clash.vercel.app/terms.html).
 
