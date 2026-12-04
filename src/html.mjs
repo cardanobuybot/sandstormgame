@@ -29,7 +29,7 @@ export const orgLd = () => ({
   logo: { '@type': 'ImageObject', url: abs('/brand/mark-512.png'), width: 512, height: 512 },
   description: 'Independent game studio, maker of the mobile strategy game Dune Clash.',
   email: site.email, foundingDate: site.founded,
-  sameAs: [game.appStore.developer],
+  sameAs: [game.appStore.developer, ...(game.googlePlay.status === 'live' ? [game.googlePlay.developer] : [])],
 });
 
 export const websiteLd = () => ({ '@type': 'WebSite', '@id': `${site.url}/#site`, url: `${site.url}/`, name: site.name, inLanguage: site.lang, publisher: { '@id': ORG } });
@@ -43,11 +43,11 @@ export const gameLd = () => ({
   gamePlatform: ['iOS', 'Web browser', ...(game.googlePlay.status === 'live' ? ['Android'] : [])],
   operatingSystem: game.googlePlay.status === 'live' ? `${game.appStore.requires}; ${game.googlePlay.requires}` : game.appStore.requires,
   inLanguage: site.lang, datePublished: game.released, softwareVersion: game.version.ios,
-  playMode: 'MultiPlayer', isAccessibleForFree: true, contentRating: `App Store ${game.rating.appStore}`,
+  playMode: 'MultiPlayer', isAccessibleForFree: true, contentRating: `App Store ${game.rating.appStore}${game.googlePlay.status === 'live' ? `; Google Play ${game.rating.googlePlay}` : ''}`,
   author: { '@id': ORG }, publisher: { '@id': ORG },
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url: game.appStore.url },
+  offers: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : [])].map((url) => ({ '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url })),
   installUrl: game.appStore.url,
-  sameAs: [game.appStore.url, game.web.url],
+  sameAs: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : []), game.web.url],
 });
 
 export const crumbsLd = (items) => ({

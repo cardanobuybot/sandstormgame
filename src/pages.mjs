@@ -17,11 +17,11 @@ const androidLine = game.googlePlay.status === 'live' ? 'iPhone, Android and web
 const GAME_FAQ = [
   ['What kind of game is Dune Clash?', `Dune Clash is a build-and-raid strategy game. You build a base in the desert, pump oil and cut scrap out of crashed spaceships, and raid other players' bases in battles of ${G.N.battleMinutes} minutes. A giant sand worm, the Sandmaw, hunts ground troops in about half of all raids.`],
   ['Is Dune Clash free?', 'Yes. The game is free to download and play and has no ads. There are optional in-app purchases: crystals, which finish builds at once or buy missing oil and scrap. Crystals are also earned by playing.'],
-  ['Where can I play Dune Clash?', `On iPhone from the App Store (iOS 15 or later) and in a web browser on any device, with nothing to install. ${game.googlePlay.status === 'live' ? 'It is also on Google Play for Android.' : 'The Android version is in closed testing on Google Play and will open to everyone soon.'}`],
+  ['Where can I play Dune Clash?', game.googlePlay.status === 'live' ? `On iPhone from the App Store (iOS 15 or later), on Android from Google Play (${game.googlePlay.requires}), and in a web browser on any device, with nothing to install.` : 'On iPhone from the App Store (iOS 15 or later) and in a web browser on any device, with nothing to install. The Android version is in closed testing on Google Play and will open to everyone soon.'],
   ['Is Dune Clash connected to the Dune films or to Clash of Clans?', 'No. Dune Clash is an original game by Sandstorm Game, an independent studio. It is not made, licensed or endorsed by the owners of the Dune novels and films or by Supercell, the maker of Clash of Clans. A dune is a hill of sand, and that is where the game takes place.'],
-  ['Do I need an account?', 'No. The game makes a guest account the first time you open it. On iPhone you can save your base to Game Center from the menu, and you can move it to any other phone, or from the browser to a phone, with a one-time transfer code.'],
+  ['Do I need an account?', `No. The game makes a guest account the first time you open it. On iPhone you can save your base to Game Center from the menu${game.googlePlay.status === 'live' ? ', on Android to your Google account' : ''}, and you can move it to any other phone, or from the browser to a phone, with a one-time transfer code.`],
   ['Can I play offline?', 'No. Dune Clash needs an internet connection, because every raid is checked on the server.'],
-  ['Is Dune Clash suitable for children?', `The App Store rates it ${game.rating.appStore}, and we make it for players of 13 and up. The violence is cartoon-like, there is no chat and there are no ads. Parents can read our guide for the details.`],
+  ['Is Dune Clash suitable for children?', `The App Store rates it ${game.rating.appStore}${game.googlePlay.status === 'live' ? ` (on Google Play: ${game.rating.googlePlay})` : ''}, and we make it for players of 13 and up. The violence is cartoon-like, there is no chat and there are no ads. Parents can read our guide for the details.`],
 ];
 
 export function gamePage(articles) {
@@ -39,14 +39,14 @@ export function gamePage(articles) {
     ['Game', game.name],
     ['Genre', 'Build-and-raid strategy: base building and raids on other players'],
     ['Developer', site.name],
-    ['Released', `${longDate(game.released)} (iPhone)`],
+    ['Released', `${longDate(game.released)} (iPhone)${game.googlePlay.status === 'live' ? `, ${longDate(game.googlePlay.released)} (Android)` : ''}`],
     ['Platforms', androidLine],
     ['Price', 'Free. Optional in-app purchases (crystals). No ads'],
     ['Players', 'Online: you raid other players\' bases while they are away'],
-    ['Age rating', `${game.rating.appStore} on the App Store; made for ages ${game.ages}`],
+    ['Age rating', `${game.rating.appStore} on the App Store${game.googlePlay.status === 'live' ? `, ${game.rating.googlePlay} on Google Play` : ''}; made for ages ${game.ages}`],
     ['Language', game.language],
-    ['Needs', `${game.appStore.requires}, or a modern browser; an internet connection`],
-    ['Latest version', `${game.version.ios} (November 2026)`],
+    ['Needs', `${game.appStore.requires}, ${game.googlePlay.status === 'live' ? `${game.googlePlay.requires}, ` : ''}or a modern browser; an internet connection`],
+    ['Latest version', game.googlePlay.status === 'live' ? `${game.version.ios} on iPhone, ${game.version.android} on Android` : `${game.version.ios} (November 2026)`],
     ['In the game', `${G.N.buildingCount} buildings, ${G.N.unitCount} units, ${G.N.citadelMax} Citadel levels, two resources`],
   ];
   const body = `<section class="hero">
@@ -106,7 +106,7 @@ ${cta('Ready to build?')}
   return {
     path: '/dune-clash/', current: '/dune-clash/', image: '/og/dune-clash.jpg',
     title: 'Dune Clash: Free Desert Build-and-Raid Strategy Game',
-    description: 'Dune Clash is a free build-and-raid strategy game for iPhone and browsers. Build a desert base, raid other players for oil and scrap, and survive the giant sand worm.',
+    description: game.googlePlay.status === 'live' ? 'Dune Clash is a free build-and-raid strategy game for iPhone, Android and browsers. Build a desert base, raid players for oil and scrap, survive the sand worm.' : 'Dune Clash is a free build-and-raid strategy game for iPhone and browsers. Build a desert base, raid other players for oil and scrap, and survive the giant sand worm.',
     body, ld: [orgLd(), gameLd(), crumbsLd([['Home', '/'], ['Dune Clash', '/dune-clash/']]), faqLd(GAME_FAQ.map(([q, text]) => ({ q, text })))],
   };
 }
@@ -265,10 +265,10 @@ ${cta()}
 
 export function pressPage() {
   const facts = [
-    ['Game', game.name], ['Developer and publisher', site.name], ['Released', `${longDate(game.released)} (App Store)`],
+    ['Game', game.name], ['Developer and publisher', site.name], ['Released', `${longDate(game.released)} (App Store)${game.googlePlay.status === 'live' ? `, ${longDate(game.googlePlay.released)} (Google Play)` : ''}`],
     ['Platforms', androidLine], ['Price', 'Free, optional in-app purchases, no ads'], ['Genre', 'Build-and-raid strategy'],
-    ['Players', 'Online, asynchronous player-versus-player raids'], ['Language', game.language], ['Age rating', `App Store ${game.rating.appStore}`],
-    ['App Store', game.appStore.url], ['Play in a browser', game.web.url], ['Website', `${site.url}/dune-clash/`], ['Contact', site.email],
+    ['Players', 'Online, asynchronous player-versus-player raids'], ['Language', game.language], ['Age rating', `App Store ${game.rating.appStore}${game.googlePlay.status === 'live' ? `; Google Play ${game.rating.googlePlay}` : ''}`],
+    ['App Store', game.appStore.url], ...(game.googlePlay.status === 'live' ? [['Google Play', game.googlePlay.url]] : []), ['Play in a browser', game.web.url], ['Website', `${site.url}/dune-clash/`], ['Contact', site.email],
   ];
   const linkify = (v) => (/^https?:/.test(v) ? `<a href="${v}" rel="noopener">${v.replace(/^https?:\/\//, '')}</a>` : v.includes('@') ? `<a href="mailto:${v}">${v}</a>` : esc(v));
   const asset = (src, label, w, h, links) => `<li><img src="${src}" alt="${esc(label)}" width="${w}" height="${h}" loading="lazy" decoding="async">${esc(label)}<br>${links.map(([t, u]) => `<a href="${u}" download>${t}</a>`).join(' · ')}</li>`;

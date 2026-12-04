@@ -47,6 +47,7 @@ export const game = {
     status: 'live',
     released: '2026-12-03',
     url: 'https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash',
+    developer: 'https://play.google.com/store/apps/developer?id=Sandstorm+Game',
     requires: 'Android 7.0 or later',
   },
   web: { url: 'https://dune-of-clash.vercel.app/' },
