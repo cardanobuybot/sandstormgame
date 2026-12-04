@@ -8,7 +8,7 @@ date: 2026-11-25
 updated: 2026-12-04
 cover: sprites b-salvage-1 b-salvage-8 b-depot-8
 coverAlt: Salvage Yards at levels 1 and 8 with a Scrap Depot
-related: oil-and-scrap-economy-guide, what-is-dune-clash, how-to-download-dune-clash
+related: oil-and-scrap-economy-guide, what-is-dune-clash, dune-clash-buildings-guide
 ---
 
 Dune Clash came out on the App Store on 24 November 2026. One day later, version 1.0.1 is out, and it is a bigger update than the number suggests. Here is what changed.

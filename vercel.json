@@ -12,7 +12,9 @@
     { "source": "/games/dune-clash(/?)", "destination": "/dune-clash/", "permanent": true },
     { "source": "/guides(/?)", "destination": "/blog/", "permanent": true },
     { "source": "/blog/play-dune-clash-in-browser(/?)", "destination": "/dune-clash/", "permanent": true },
-    { "source": "/blog/play-dune-clash-in-browser.md", "destination": "/dune-clash/", "permanent": true }
+    { "source": "/blog/play-dune-clash-in-browser.md", "destination": "/dune-clash/", "permanent": true },
+    { "source": "/blog/how-to-download-dune-clash(/?)", "destination": "/dune-clash/", "permanent": true },
+    { "source": "/blog/how-to-download-dune-clash.md", "destination": "/dune-clash/", "permanent": true }
   ],
   "headers": [
     {

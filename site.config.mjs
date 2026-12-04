@@ -38,7 +38,7 @@ export const game = {
     /**
      * The App Store does not carry the game in the European Union yet (Apple is still confirming the trader status).
      * Delete this line when it does: the note under the download buttons and the line in llms.txt go away.
-     * The articles that mention it are edited by hand: how-to-download-dune-clash, dune-clash-faq, what-is-dune-clash.
+     * The articles that mention it are edited by hand: dune-clash-faq, what-is-dune-clash.
      */
     note: 'Not in the App Store of EU countries yet',
   },

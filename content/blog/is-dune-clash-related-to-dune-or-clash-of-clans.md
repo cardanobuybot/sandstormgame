@@ -68,4 +68,4 @@ It is in the App Store and on Google Play under the name "Clash of Clans", publi
 
 ## And if you want to try Dune Clash
 
-It is free, has no ads, and takes about a minute to start: [how to download Dune Clash](/blog/how-to-download-dune-clash/).
+It is free, has no ads, and takes about a minute to start: get it on the [App Store](https://apps.apple.com/app/dune-clash/id6837478004) or [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash).

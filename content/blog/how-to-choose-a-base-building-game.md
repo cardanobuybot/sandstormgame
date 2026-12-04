@@ -103,4 +103,4 @@ Copy this and fill it in for any game you are considering.
 
 ## One more test: try it for free
 
-The best check is twenty minutes of play before you commit. Dune Clash is free and asks for no account, so that test costs nothing: [how to download Dune Clash](/blog/how-to-download-dune-clash/). For a comparison with the best-known game of the genre, see [how Dune Clash compares with Clash of Clans](/blog/games-like-clash-of-clans-dune-clash/).
+The best check is twenty minutes of play before you commit. Dune Clash is free and asks for no account, so that test costs nothing: [get it for iPhone or Android](/dune-clash/#get). For a comparison with the best-known game of the genre, see [how Dune Clash compares with Clash of Clans](/blog/games-like-clash-of-clans-dune-clash/).

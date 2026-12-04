@@ -89,4 +89,4 @@ It would be easy to leave this part out. Here it is anyway.
 
 ## Try it
 
-It is free on iPhone and Android: [how to get Dune Clash](/blog/how-to-download-dune-clash/). If you want to compare more carefully before you start any game of this kind, we wrote a checklist: [7 things to check before you start a base-building game](/blog/how-to-choose-a-base-building-game/).
+It is free on iPhone and Android: get it on the [App Store](https://apps.apple.com/app/dune-clash/id6837478004) or [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash). If you want to compare more carefully before you start any game of this kind, we wrote a checklist: [7 things to check before you start a base-building game](/blog/how-to-choose-a-base-building-game/).

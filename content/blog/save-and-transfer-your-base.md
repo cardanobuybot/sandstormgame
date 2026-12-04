@@ -8,7 +8,7 @@ date: 2026-11-25
 updated: 2026-12-04
 cover: shot code
 coverAlt: The transfer code window in Dune Clash
-related: how-to-download-dune-clash, dune-clash-faq, dune-clash-beginners-guide
+related: dune-clash-faq, dune-clash-beginners-guide, 10-beginner-mistakes
 ---
 
 Dune Clash never asks you to sign up. You open it and play, as a guest. That is pleasant on day one and risky on day thirty: a guest base belongs to one device. This page shows how to make it safe, in about a minute.

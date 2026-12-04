@@ -8,7 +8,7 @@ date: 2026-11-25
 updated: 2026-12-04
 cover: sprites worm u-flyer b-turret-5
 coverAlt: The Sandmaw, a Flyer and a Turret
-related: what-is-dune-clash, dune-clash-beginners-guide, how-to-download-dune-clash
+related: what-is-dune-clash, dune-clash-beginners-guide, save-and-transfer-your-base
 faq: yes
 ---
 
@@ -40,7 +40,7 @@ It is rated 9+ on the App Store, and we make it for players of 13 and up. It has
 
 ### Where can I download Dune Clash?
 
-On iPhone from the App Store, on Android from Google Play. Both are free. [All the official links](/blog/how-to-download-dune-clash/).
+On iPhone from the [App Store](https://apps.apple.com/app/dune-clash/id6837478004), on Android from [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash). Both are free.
 
 ### Is Dune Clash on Android?
 
@@ -52,7 +52,7 @@ The game is not listed in the App Store of European Union countries yet, while A
 
 ### How much space does Dune Clash need?
 
-Very little: the download is well under 20 MB on iPhone and on Android. [Where to get it](/blog/how-to-download-dune-clash/).
+Very little: the download is well under 20 MB on iPhone and on Android.
 
 ### Does Dune Clash work offline?
 

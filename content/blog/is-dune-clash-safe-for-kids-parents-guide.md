@@ -119,7 +119,7 @@ We will not call a raiding game educational. But it does reward things worth pra
 - **9 to 12:** the App Store rating allows it, but the game is not directed at children under 13, so this one is your call. If you say yes, switch purchases off first and help choose the commander name.
 - **13 and up:** this is who we make it for.
 
-If you would like to see it before deciding, install it on your own phone first: it is free, and nothing has to be bought. [How to download Dune Clash](/blog/how-to-download-dune-clash/). Twenty minutes will show you everything described here.
+If you would like to see it before deciding, install it on your own phone first: it is free, and nothing has to be bought. It is on the [App Store](https://apps.apple.com/app/dune-clash/id6837478004) and [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash). Twenty minutes will show you everything described here.
 
 ## Contact
 
