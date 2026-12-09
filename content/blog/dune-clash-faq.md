@@ -116,7 +116,7 @@ Two at the start, three from Citadel 4 and four from Citadel 7. Builders are not
 
 ### Are there clans or chat in Dune Clash?
 
-No, not today. There is no chat of any kind. Clans are the next large feature planned.
+There are clans, but no chat. Since the update of December 2026 you can found a clan for {{n:clanCost}} oil or join one for free, with up to {{n:clanMembers}} players, and clanmates send each other drones. Players cannot write to each other: a clan's page shows a log that the game writes itself. How it all works: [the clans update](/blog/dune-clash-update-clans-drones-sandstone/).
 
 ## Being raided
 

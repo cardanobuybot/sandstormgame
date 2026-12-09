@@ -5,7 +5,7 @@ description: Looking for a game like Clash of Clans? An honest look at what Dune
 category: basics
 order: 5
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: screen 1 u-bulwark
 coverAlt: A Dune Clash base on a phone screen next to a Bulwark tank
 related: what-is-dune-clash, how-to-choose-a-base-building-game, is-dune-clash-related-to-dune-or-clash-of-clans
@@ -56,7 +56,7 @@ There is not one advert in Dune Clash. The game earns money only from optional p
 
 It would be easy to leave this part out. Here it is anyway.
 
-- **No clans, no clan wars, no chat.** For many players that is the heart of the genre. Clans are the next large feature we plan to build, but they are not in the game today.
+- **Clans, but no clan wars and no chat.** Clans arrived in December 2026: clanmates send each other drones that help in raids. For many players wars and chat are the heart of the genre, and Dune Clash does not have them.
 - **No heroes and no spells.** Battles are decided by which units you bring and where you land them.
 - **Far fewer players.** The game came out in November 2026. While the player pool is small, some of the bases you raid are copies of real bases whose owners lose nothing (labelled "Echo") or computer-built bases (labelled "Outpost").
 - **Less content.** {{n:buildingCount}} buildings, {{n:unitCount}} units, {{n:citadelMax}} Citadel levels. A game that has been growing for more than a decade has much more of everything.
@@ -71,7 +71,7 @@ It would be easy to leave this part out. Here it is anyway.
 | Setting | Fantasy village | Desert planet, oil rigs, crashed spaceships |
 | Main building | Town Hall | Citadel, {{n:citadelMax}} levels |
 | Raids on other players | Yes | Yes, {{n:battleMinutes}} minutes each |
-| Clans and clan wars | Yes | No (planned) |
+| Clans and clan wars | Yes | Clans without chat; no wars |
 | Heroes and spells | Yes | No |
 | A neutral monster that hunts the attacker | No | Yes, the Sandmaw |
 | What your army is made of | Fantasy troops, from barbarians to dragons | Soldiers, tanks, artillery and aircraft |
@@ -84,7 +84,7 @@ It would be easy to leave this part out. Here it is anyway.
 
 ## Who should wait
 
-- You play these games **for the clan**. Come back when clans arrive.
+- You play these games **for clan wars and clan chat**. Dune Clash has clans, but neither of those.
 - You want **hundreds of hours of content** on day one.
 
 ## Try it

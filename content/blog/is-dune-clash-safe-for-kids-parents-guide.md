@@ -5,7 +5,7 @@ description: What parents should know about Dune Clash: age rating, content, con
 category: help
 order: 4
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: sprites b-citadel-4 u-infantry
 coverAlt: A Citadel and an Infantry soldier from Dune Clash
 related: dune-clash-crystals-guide, save-and-transfer-your-base, fair-play-server-replays-anti-cheat
@@ -44,15 +44,16 @@ It is a game of planning: what to build first, how to lay out a base, which troo
 This is usually the question that matters most, so plainly:
 
 - There is **no chat**: no text chat, no voice, no private messages.
-- There are **no friend lists** and **no clans or groups**.
-- There is **no way to send anything** to another player, or to receive anything from one.
+- There are **no friend lists**. There are **clans** (since December 2026), but a clan has **no chat** either: its page shows a log that the game writes itself, such as who joined and who asked for drones.
+- The only thing players can send each other is a **drone**, a game item, and only inside a clan. No messages, pictures or links.
 
 What players do see of each other:
 
 - A **commander name**, up to 16 characters, which each player chooses. It appears when someone raids a base, in the battle log and on the ladder.
-- The **base** itself, when it is raided.
+- A **clan name**, up to {{n:clanNameMax}} characters, if the player is in a clan.
+- The **base** itself, when it is raided or visited: any player can look at another player's base from the ladder or the battle log.
 
-Names are checked against a filter when they are chosen. Next to every name there is a flag: tapping it hides that name for your child at once and reports it to us; a name reported by several players is reset to a neutral one. We also read reports sent by e-mail.
+Names of players and of clans are checked against a filter when they are chosen, and before picking one a player has to accept the rules for names. Next to every name there is a flag: tapping it hides that name for your child at once and reports it to us; a name reported by several players is reset to a neutral one. We also read reports sent by e-mail.
 
 **Our advice:** help your child choose a commander name that is not their real name and gives away nothing personal.
 
@@ -62,7 +63,7 @@ One thing to explain to a younger child: their base *will* be attacked by other 
 
 The game is free and has no adverts.
 
-It sells one thing: **crystals**, in five packs from US $0.99 to US $49.99 (shown in your local currency). Crystals shorten waiting times. They do not unlock anything that cannot be earned by playing, and the game hands out a modest number for free.
+It sells one thing: **crystals**, in five packs from US $0.99 to US $49.99 (shown in your local currency). Crystals shorten waiting times, and they buy two extras: the Sandstone look of the game and a copy of another player's base layout. They do not unlock anything that cannot be earned by playing, and the game hands out a modest number for free.
 
 - Purchases exist only in the **iPhone and Android apps** and always go through Apple or Google. The game never asks for card details.
 - There are **no loot boxes** or other purchases with random contents. A pack always contains exactly the stated number of crystals.

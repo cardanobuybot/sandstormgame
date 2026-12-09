@@ -5,6 +5,7 @@ description: How to arrange a base in Dune Clash: what to put in the middle, how
 category: strategy
 order: 4
 date: 2026-11-25
+updated: 2026-12-09
 cover: screen 1 b-wall-8
 coverAlt: A walled Dune Clash base and a top-level wall piece
 related: dune-clash-defenses-guide, walls-guide, traps-guide-mines-sand-blinds-sky-snares
@@ -97,6 +98,12 @@ Watch three things:
 3. **Which gun never fired?** It is in the wrong place. Which Mine never went off? Same.
 
 Change one thing, and watch the next replay. Three or four rounds of this beat any layout copied from someone else, because it is fitted to the raiders you actually meet.
+
+## Borrow a layout
+
+You can look at any player's base: tap the eye next to a name on the ladder or in the battle log. Mines and hidden guns are not shown, just as in a raid. If you like what you see, **Copy layout** ({{n:copyLayout}} crystals) moves your buildings to where that base keeps buildings of the same kind. Levels are not copied, and buildings you have more of stay where they are or move to the nearest free spot. The game warns you when the two Citadels are at different levels, and charges nothing if no building would move.
+
+Treat a copied layout as a start, not an answer: then let your own replays adjust it.
 
 ## Before you log off
 

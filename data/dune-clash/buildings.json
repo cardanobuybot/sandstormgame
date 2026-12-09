@@ -483,6 +483,33 @@
    }
   ]
  },
+ "dronebay": {
+  "name": "Drone Bay",
+  "desc": "Keeps the drones your clan sends you: repair drones guard your base, scout and supply drones fly with your raids.",
+  "category": "army",
+  "size": 3,
+  "unlock": 3,
+  "levels": [
+   {
+    "hp": 700,
+    "cost": 3500,
+    "time": 600,
+    "drones": 1
+   },
+   {
+    "hp": 840,
+    "cost": 11000,
+    "time": 3600,
+    "drones": 2
+   },
+   {
+    "hp": 1008,
+    "cost": 26000,
+    "time": 10800,
+    "drones": 3
+   }
+  ]
+ },
  "turret": {
   "name": "Turret",
   "desc": "Rapid fire at ground targets. Shreds infantry.",

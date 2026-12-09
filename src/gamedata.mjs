@@ -80,6 +80,7 @@ export function buildingLevels(key) {
   if (key === 'depot') add('Stores scrap', (l) => num(l.scrapStorage));
   if (b.levels[0].housing) add('Army space', (l) => String(l.housing));
   if (key === 'proving') add('Units can reach level', (l, i) => String(i + 2));
+  if (b.levels[0].drones) add('Drones it holds', (l) => String(l.drones));
   if (b.levels[0].damage) {
     add(b.category === 'trap' ? 'Damage' : 'Damage per shot', (l) => num(l.damage));
     if (b.levels[0].cooldown) add('Damage per second', (l) => dec(l.damage / l.cooldown));
@@ -144,7 +145,7 @@ export function buildingsSummary() {
     { html: `<a href="/blog/dune-clash-buildings-guide/#${key}">${b.name}</a>`, text: b.name },
     CATEGORY[b.category], `${b.size}×${b.size}`, paysWith(key), String(b.unlock), String(b.levels.length), b.desc,
   ]);
-  return { caption: 'All 17 buildings', head, rows };
+  return { caption: `All ${rows.length} buildings`, head, rows };
 }
 
 export function defensesSummary() {
@@ -414,7 +415,23 @@ export function echoLoot() {
   return { caption: 'A full raid on an Echo of your own level, if its stores and producers are at top level', head, rows };
 }
 
+/** The three drones clanmates send each other (config.clans.drones). */
+export function drones() {
+  const used = { repair: 'All at once, in the next real raid on you', scout: 'One, in your next raid', supply: 'One, in your next raid' };
+  const head = ['Drone', 'The sender pays', 'What it does', 'Used up'];
+  const rows = Object.entries(config.clans.drones).map(([key, d]) => [d.name, `${num(d.cost)} ${d.pays}`, d.desc, used[key] ?? '']);
+  return { caption: 'The drones', head, rows };
+}
+
+/** Clan levels: points are drones sent by members (config.clans.levels). */
+export function clanLevels() {
+  const head = ['Clan level', 'Drones sent by members', 'Extra drone slots for every member', 'Wait between requests'];
+  const rows = config.clans.levels.map((l, i) => [String(i + 1), l.xp ? num(l.xp) : 'from the start', l.slots ? `+${l.slots}` : 'none', `${l.cooldownMin} minutes`]);
+  return { caption: 'What a clan gets at every level', head, rows };
+}
+
 export const TABLES = {
+  drones, 'clan-levels': clanLevels,
   units: unitsSummary, buildings: buildingsSummary, defenses: defensesSummary, 'citadel-unlocks': citadelUnlocks, 'citadel-limits': citadelLimits,
   'citadel-caps': citadelCaps, 'army-space': armySpace, 'loot-share': lootShare, 'loot-level': lootByLevel, trophies, 'crystal-finish': crystalFinish,
   'crystal-buy': crystalBuy, 'crystal-packs': crystalPacks, 'next-cost': nextCost, economy, stages, 'worm-health': wormHealth, 'worm-bites': wormBites,
@@ -463,6 +480,23 @@ export const N = {
   topWorm: num(monster.hp + monster.hpPerHousing * spaceAt(config.citadel.length)),
   buildDays: Math.round((stageWork().reduce((a, w) => a + w.time, 0) + buildings.citadel.levels.reduce((a, l) => a + l.time, 0)) / 86400),
   buildDaysBusy: Math.round((stageWork().reduce((a, w) => a + w.time / w.builders, 0) + buildings.citadel.levels.reduce((a, l) => a + l.time, 0)) / 86400),
+  clanCost: num(config.clans.createCost),
+  clanMembers: config.clans.maxMembers,
+  clanLevels: config.clans.levels.length,
+  clanEmblems: config.clans.emblems,
+  clanNameMin: config.clans.nameLength[0],
+  clanNameMax: config.clans.nameLength[1],
+  requestWait: config.clans.levels[0].cooldownMin,
+  requestWaitTop: config.clans.levels[config.clans.levels.length - 1].cooldownMin,
+  droneBayFrom: buildings.dronebay.unlock,
+  droneBayMax: buildings.dronebay.levels[buildings.dronebay.levels.length - 1].drones,
+  repairDroneCost: num(config.clans.drones.repair.cost),
+  scoutDroneCost: num(config.clans.drones.scout.cost),
+  supplyDroneCost: num(config.clans.drones.supply.cost),
+  repairHeal: dec(config.clans.drones.repair.heal * 100),
+  supplyBonus: Math.round(config.clans.drones.supply.bonus * 100),
+  copyLayout: config.crystals.copyLayout,
+  lookPrice: config.looks.sandstone.price,
   researchDays: Math.round(Object.values(units).flatMap((u) => u.levels.slice(1)).reduce((a, l) => a + l.time, 0) / 86400),
 };
 

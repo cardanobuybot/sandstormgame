@@ -18,8 +18,11 @@ OUT = os.path.join(os.path.dirname(__file__), '..', 'public', 'img', 'dc', 'spri
 MAX = 320  # longest side of a picture, in pixels (shown at up to 160 CSS pixels)
 
 atlas = json.load(open(f'{GAME}/src/rendering/sprites.gen.json'))
-frames = atlas['frames']
-pages = [Image.open(f'{GAME}/public/sprites/{p}').convert('RGBA') for p in atlas['pages']]
+frames = FRAMES = atlas['frames']
+pages = PAGES = [Image.open(f'{GAME}/public/sprites/{p}').convert('RGBA') for p in atlas['pages']]
+# the bought Sandstone look: a second atlas whose frames replace the default ones of the same name
+sand = json.load(open(f'{GAME}/src/rendering/sprites.sandstone.gen.json'))
+SAND = (sand['frames'], [Image.open(f'{GAME}/public/sprites/{p}').convert('RGBA') for p in sand['pages']])
 buildings = json.load(open(f'{GAME}/src/data/buildings.json'))
 units = json.load(open(f'{GAME}/src/data/units.json'))
 
@@ -29,7 +32,7 @@ BUILDING_ART = {
     'depot': ('depot', None), 'barracks': ('barracks', None), 'proving': ('proving', None), 'motor': ('motor', None),
     'rotor': ('rotor', None), 'turret': ('turret', 'turreth'), 'shellpit': ('shellpit', None), 'flak': ('flak', 'flakh'),
     'blind': ('blind', 'blindh'), 'rocket': ('rocket', 'rocketh'), 'wall': ('wall', None), 'trap': ('trap', None),
-    'snare': ('snare', None),
+    'snare': ('snare', None), 'dronebay': ('dronebay', None),
 }
 UNIT_ART = {
     'infantry': ('inf', 4), 'shooter': ('sho', 4), 'breaker': ('brk', 0), 'scavenger': ('scv', 0), 'flyer': ('fly', 2),
@@ -37,8 +40,10 @@ UNIT_ART = {
 }
 
 
-def compose(parts, limit=MAX):
-    """parts: [(frame name, dx, dy)] in world pixels from the first frame's anchor. Returns an RGBA image."""
+def compose(parts, limit=MAX, atlas=None):
+    """parts: [(frame name, dx, dy)] in world pixels from the first frame's anchor. Returns an RGBA image.
+    atlas: (frames, pages) of another look; the default look when left out."""
+    frames, pages = atlas or (FRAMES, PAGES)
     boxes = []
     for name, dx, dy in parts:
         f = frames[name]
@@ -94,6 +99,15 @@ for key in units:
 
 for name, frame, limit in (('worm', 'worm_0', 360), ('ico-oil', 'ico_barrel', 96), ('ico-scrap', 'ico_scrap', 96), ('blind-hidden', 'blind_hidden', 200)):
     sizes[name] = save(compose([(frame, 0, 0)], limit), name)
+
+# the drones clanmates send each other
+for name, frame in (('d-repair', 'drone_repair_0'), ('d-scout', 'drone_scout_0'), ('d-supply', 'drone_supply_0')):
+    sizes[name] = save(compose([(frame, 0, 0)], 200), name)
+
+# the Sandstone look (s-…): the same names as above with an s- in front
+for name, frame, limit in (('s-b-citadel-8', 'citadel_8', MAX), ('s-b-citadel-4', 'citadel_4', MAX), ('s-b-dronebay-3', 'dronebay_3', MAX),
+                           ('s-d-repair', 'drone_repair_0', 200)):
+    sizes[name] = save(compose([(frame, 0, 0)], limit, SAND), name)
 
 json.dump({k: list(v) for k, v in sorted(sizes.items())}, open(os.path.join(OUT, 'sizes.json'), 'w'), indent=0)
 total = sum(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT))

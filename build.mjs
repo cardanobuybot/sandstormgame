@@ -117,7 +117,8 @@ ${game.appStore.note ? '- The App Store does not carry the game in European Unio
 - The Sandmaw, a neutral giant sand worm, appears in about ${G.N.wormChance}% of raids, attacks ground units of the attacker, ignores buildings and aircraft, and can be killed once it surfaces.
 - Units cost nothing and have no training time: each raid the attacker may deploy any mix that fits the army space.
 - Every raid is replayed on the server from the attacker's deployment orders, so results cannot be faked.
-- There are no clans and no chat in the game yet. An internet connection is required.
+- Clans since December 2026: up to ${G.N.clanMembers} players; clanmates send each other drones (repair, scout, supply) kept in a Drone Bay. There is no chat of any kind.
+- The Sandstone look redraws the game for ${G.N.lookPrice} crystals; any base can be visited, and its layout copied for ${G.N.copyLayout} crystals. An internet connection is required.
 - ${disclaimer}`;
 
 const group = (key) => articles.filter((a) => a.category === key).sort((a, b) => a.order - b.order);

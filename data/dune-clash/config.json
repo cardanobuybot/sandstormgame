@@ -23,6 +23,7 @@
     "proving": 0,
     "motor": 0,
     "rotor": 0,
+    "dronebay": 0,
     "turret": 1,
     "shellpit": 0,
     "flak": 0,
@@ -46,6 +47,7 @@
     "proving": 1,
     "motor": 0,
     "rotor": 0,
+    "dronebay": 0,
     "turret": 2,
     "shellpit": 0,
     "flak": 0,
@@ -69,6 +71,7 @@
     "proving": 1,
     "motor": 1,
     "rotor": 0,
+    "dronebay": 1,
     "turret": 2,
     "shellpit": 1,
     "flak": 0,
@@ -92,6 +95,7 @@
     "proving": 1,
     "motor": 1,
     "rotor": 1,
+    "dronebay": 1,
     "turret": 3,
     "shellpit": 1,
     "flak": 1,
@@ -115,6 +119,7 @@
     "proving": 1,
     "motor": 1,
     "rotor": 1,
+    "dronebay": 1,
     "turret": 3,
     "shellpit": 1,
     "flak": 1,
@@ -138,6 +143,7 @@
     "proving": 1,
     "motor": 1,
     "rotor": 1,
+    "dronebay": 1,
     "turret": 4,
     "shellpit": 2,
     "flak": 1,
@@ -161,6 +167,7 @@
     "proving": 1,
     "motor": 1,
     "rotor": 1,
+    "dronebay": 1,
     "turret": 4,
     "shellpit": 2,
     "flak": 2,
@@ -184,6 +191,7 @@
     "proving": 1,
     "motor": 1,
     "rotor": 1,
+    "dronebay": 1,
     "turret": 5,
     "shellpit": 3,
     "flak": 2,
@@ -320,6 +328,7 @@
     2500
    ]
   ],
+  "copyLayout": 50,
   "packs": [
    {
     "id": "crystals_100",
@@ -347,5 +356,69 @@
     "name": "Crate of Crystals"
    }
   ]
+ },
+ "looks": {
+  "sandstone": {
+   "name": "Sandstone",
+   "price": 550
+  }
+ },
+ "clans": {
+  "createCost": 5000,
+  "maxMembers": 30,
+  "nameLength": [
+   3,
+   20
+  ],
+  "emblems": 8,
+  "levels": [
+   {
+    "xp": 0,
+    "slots": 0,
+    "cooldownMin": 20
+   },
+   {
+    "xp": 20,
+    "slots": 1,
+    "cooldownMin": 20
+   },
+   {
+    "xp": 60,
+    "slots": 1,
+    "cooldownMin": 10
+   },
+   {
+    "xp": 150,
+    "slots": 2,
+    "cooldownMin": 10
+   },
+   {
+    "xp": 300,
+    "slots": 2,
+    "cooldownMin": 5
+   }
+  ],
+  "drones": {
+   "repair": {
+    "name": "Repair Drone",
+    "desc": "Guards your base: patches up damaged buildings during one enemy raid.",
+    "cost": 1500,
+    "pays": "scrap",
+    "heal": 0.015
+   },
+   "scout": {
+    "name": "Scout Drone",
+    "desc": "Flies with your next raid: shows mines and hidden guns.",
+    "cost": 1000,
+    "pays": "oil"
+   },
+   "supply": {
+    "name": "Supply Drone",
+    "desc": "Flies with your next raid: 10% more oil and scrap.",
+    "cost": 1000,
+    "pays": "oil",
+    "bonus": 0.1
+   }
+  }
  }
 }

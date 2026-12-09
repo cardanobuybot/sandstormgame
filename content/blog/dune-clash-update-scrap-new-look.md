@@ -5,7 +5,7 @@ description: Dune Clash 1.0.1 is out on the App Store. It adds scrap as a second
 category: news
 order: 1
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: sprites b-salvage-1 b-salvage-8 b-depot-8
 coverAlt: Salvage Yards at levels 1 and 8 with a Scrap Depot
 related: oil-and-scrap-economy-guide, what-is-dune-clash, dune-clash-buildings-guide
@@ -73,3 +73,5 @@ Your base has a new home theme, "Sandmaw Rising". If you would rather play in si
 ## What is next
 
 Still to come: the public Android release, the App Store listing in the European Union, and clans, the next large feature we plan to build. We will write here when each one happens.
+
+*Update, 9 December 2026:* all three have happened. The game came out on Google Play on 3 December, clans arrived with the next update ([what it brings](/blog/dune-clash-update-clans-drones-sandstone/)), and since 9 December the App Store carries Dune Clash in the European Union as well.

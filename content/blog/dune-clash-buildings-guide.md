@@ -1,10 +1,11 @@
 ---
-title: Dune Clash Buildings Guide: All 17 Buildings and Every Level
+title: Dune Clash Buildings Guide: All 18 Buildings and Every Level
 short: Buildings guide
 description: Every building in Dune Clash with cost, build time, health and stats at every level, what each one is for and when to upgrade it. Taken from the game's data.
 category: guides
 order: 1
 date: 2026-11-25
+updated: 2026-12-09
 cover: sprites b-collector-8 b-citadel-8 b-storage-8 b-turret-8
 coverAlt: A pumpjack, the Citadel, an oil tank and a turret at their top levels
 related: citadel-upgrade-guide, dune-clash-defenses-guide, oil-and-scrap-economy-guide
@@ -87,6 +88,14 @@ Unlocks vehicles: the Ram at Citadel 3, the Scavenger at 4, the Bulwark at 5, th
 Unlocks aircraft: the Flyer at Citadel 4 and the Thunderwing at Citadel 7. Aircraft ignore walls, mines and the worm, which makes this one of the big steps in the game. See the [air guide](/blog/air-units-guide-flyer-thunderwing/).
 
 {{levels:rotor}}
+
+{{building:dronebay}}
+
+Holds the drones your clanmates send you. Repair Drones patch up your buildings while you are being raided; Scout and Supply Drones fly with your next raid. You need to be in a clan to receive any, and the clanmate who sends a drone pays for it, not you. Every level makes room for one more drone, and a higher clan level adds more. How drones work: [the clans update](/blog/dune-clash-update-clans-drones-sandstone/).
+
+{{gallery:dronebay}}
+
+{{levels:dronebay}}
 
 {{building:turret}}
 

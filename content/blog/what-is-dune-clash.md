@@ -21,6 +21,7 @@ That is the whole game in four sentences. The rest of this page fills in the det
 - **Where:** iPhone (App Store) and Android (Google Play).
 - **Price:** free, no ads. You can buy crystals to speed things up, and you also earn them by playing.
 - **Size of the game:** {{n:buildingCount}} buildings, {{n:unitCount}} units, {{n:citadelMax}} Citadel levels, two resources.
+- **Together:** clans of up to {{n:clanMembers}} players who send each other drones. There is no chat.
 - **Who makes it:** Sandstorm Game, an independent one-person studio.
 - **For whom:** players of 13 and up who like planning a base and then testing it against real people.
 
@@ -70,7 +71,7 @@ While you scout, a tremor reading tells you whether the worm is coming in this b
 
 ## What it does not have yet
 
-Dune Clash is a new game from a very small studio, and some things you may expect are not there: no clans, no chat, no languages other than English. Clans are the next big feature planned. While there are still few players, some of the bases you raid are labelled copies of real bases (Echoes) or computer-built Outposts; the game always tells you which.
+Dune Clash is a new game from a very small studio, and some things you may expect are not there: no chat (clans arrived in December 2026 without one), no clan wars and no languages other than English. While there are still few players, some of the bases you raid are labelled copies of real bases (Echoes) or computer-built Outposts; the game always tells you which.
 
 ## What it costs
 

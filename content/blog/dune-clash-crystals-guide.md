@@ -5,7 +5,7 @@ description: Where free crystals come from in Dune Clash, what finishing a job o
 category: guides
 order: 6
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: shot crystals b-citadel-5
 coverAlt: The crystal window in Dune Clash next to a Citadel
 related: free-to-play-guide, citadel-upgrade-guide, is-dune-clash-safe-for-kids-parents-guide
@@ -15,12 +15,14 @@ Crystals are the one thing in Dune Clash you can buy with real money. They are a
 
 ## What crystals do
 
-Two things, and nothing else:
+Four things, and nothing else:
 
 1. **Finish a job at once**: any building, upgrade or research that is still running.
 2. **Buy the oil or scrap you are short of** for one purchase. If you tap Upgrade without enough oil, the game offers the missing amount for crystals.
+3. **Buy the Sandstone look** for {{n:lookPrice}} crystals: the whole game drawn anew, with music of its own (menu ☰ › Look of the game). You can try it on for free first.
+4. **Copy another player's base layout** for {{n:copyLayout}} crystals, when you visit their base from the ladder or the battle log.
 
-Crystals do not buy trophies, units, extra builders or anything a patient player cannot get. They buy time.
+Crystals do not buy trophies, units, extra builders or anything a patient player cannot get. They buy time, a look that changes nothing in a fight, and a layout you could also build by hand.
 
 {{shot:crystals|Tap the crystal counter at the top of your base to open this window.}}
 
@@ -74,6 +76,11 @@ Purchases are final apart from the store's own refund rules, and crystals cannot
 - **The last stretch of a long upgrade** when it blocks everything else: the Citadel, or the Proving Ground before a research you are waiting for.
 - **A long job you want finished before you go away** for a few days, so your builders are not stuck on it.
 - **The missing few thousand** for a Citadel upgrade when your stores are nearly full and a raid could take the lot. Buying 5,000 oil costs 12 crystals; losing 20,000 to a raider costs more.
+
+**A matter of taste:**
+
+- **The Sandstone look.** It changes how the game looks and sounds, not a single number in a fight. Everyone who raids or visits your base sees it. Try it on for free before you pay.
+- **Copying a layout.** It saves an evening of dragging buildings around; the same layout placed by hand costs nothing. Only where buildings stand is copied, never their levels.
 
 **Poor uses:**
 

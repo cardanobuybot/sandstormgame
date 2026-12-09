@@ -25,7 +25,7 @@ export const game = {
   genre: ['Strategy', 'Base building', 'Build and raid'],
   released: '2026-11-24',
   /** Versions the numbers on the site were taken from (data/dune-clash/*.json is a copy of the game's balance files). */
-  version: { ios: '1.0.1', android: '0.1.21', data: '2026-11-25' },
+  version: { ios: '1.0.2', android: '0.1.31', data: '2026-12-09' },
   price: 'Free, with optional in-app purchases',
   language: 'English',
   ages: '13 and up',

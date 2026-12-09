@@ -20,6 +20,7 @@ const GAME_FAQ = [
   ['Where can I play Dune Clash?', game.googlePlay.status === 'live' ? `On iPhone from the App Store (iOS 15 or later) and on Android from Google Play (${game.googlePlay.requires}). Both are free.${game.appStore.note ? ' In the European Union the iPhone version is not in the App Store yet; it is on its way.' : ''}` : 'On iPhone from the App Store (iOS 15 or later) and in a web browser on any device, with nothing to install. The Android version is in closed testing on Google Play and will open to everyone soon.'],
   ['Is Dune Clash connected to the Dune films or to Clash of Clans?', 'No. Dune Clash is an original game by Sandstorm Game, an independent studio. It is not made, licensed or endorsed by the owners of the Dune novels and films or by Supercell, the maker of Clash of Clans. A dune is a hill of sand, and that is where the game takes place.'],
   ['Do I need an account?', `No. The game makes a guest account the first time you open it. On iPhone you can save your base to Game Center from the menu${game.googlePlay.status === 'live' ? ', on Android to your Google account' : ''}, and you can move it to any other phone with a one-time transfer code.`],
+  ['Are there clans in Dune Clash?', `Yes, since December 2026. Found a clan for ${G.N.clanCost} oil or join one for free, with up to ${G.N.clanMembers} players. Clanmates send each other drones: repair drones guard your base during a raid, scout and supply drones fly with your raids. There is no chat.`],
   ['Can I play offline?', 'No. Dune Clash needs an internet connection, because every raid is checked on the server.'],
   ['Is Dune Clash suitable for children?', `The App Store rates it ${game.rating.appStore}${game.googlePlay.status === 'live' ? ` (on Google Play: ${game.rating.googlePlay})` : ''}, and we make it for players of 13 and up. The violence is cartoon-like, there is no chat and there are no ads. Parents can read our guide for the details.`],
 ];
@@ -32,7 +33,7 @@ export function gamePage(articles) {
     'Your base: pumpjacks, tanks, guns and a wall around them.',
     'A raid in full swing. You have three minutes.',
     'Scouting: 30 seconds to find a way in.',
-    'The build menu: 17 buildings, paid with oil or scrap.',
+    'The build menu: every building, paid with oil or scrap.',
     'Three stars: everything destroyed.',
   ];
   const facts = [
@@ -77,6 +78,8 @@ export function gamePage(articles) {
 <article>${G.buildingPic('storage', 8, 128)}<div><h3>Raid other commanders</h3><p>Scout a real player's base for ${G.N.scoutSeconds} seconds, then land your troops. You have ${G.N.battleMinutes} minutes to earn up to three stars and carry off oil and scrap. ${link('how-to-get-three-stars-attack-guide', 'How to take three stars')}</p></div></article>
 <article>${G.sprite('worm', 'The Sandmaw, a giant sand worm', 'sprite', 128)}<div><h3>Dodge the Sandmaw</h3><p>In about half of all raids a sand worm comes for whoever is making noise on the ground. It ignores buildings and cannot reach aircraft. Once it surfaces, your troops can kill it. ${link('how-to-beat-the-sandmaw', 'How to beat the Sandmaw')}</p></div></article>
 <article>${G.buildingPic('turret', 8, 128)}<div><h3>Defend what you hold</h3><p>Others raid you while you are away. Walls, five kinds of guns, mines and hidden launchers decide how much they take, and a replay shows where the base gave way. ${link('dune-clash-defenses-guide', 'Defenses explained')}</p></div></article>
+<article>${G.buildingPic('dronebay', 3, 128)}<div><h3>Join a clan</h3><p>Found a clan or join one. Clanmates send each other drones: repair drones patch up your base while it is raided, scout and supply drones fly with your raids. There is no chat. ${link('dune-clash-update-clans-drones-sandstone', 'Clans and drones')}</p></div></article>
+<article>${G.sprite('s-b-citadel-8', 'The Citadel in the Sandstone look', 'sprite', 128)}<div><h3>Pick a look</h3><p>The Sandstone look draws the whole game anew, with music of its own, for ${G.N.lookPrice} crystals. Try it on for free first. Everyone who raids or visits your base sees it. ${link('dune-clash-crystals-guide', 'What crystals buy')}</p></div></article>
 <article>${G.buildingPic('proving', 5, 128)}<div><h3>Win fairly</h3><p>Every raid is played again on the server from the orders you gave, so a result cannot be faked. No ads, and nothing in the store that a patient player cannot earn. ${link('fair-play-server-replays-anti-cheat', 'How it works')}</p></div></article>
 </div>
 </div></section>
@@ -145,7 +148,7 @@ ${storeButtons()}
 
 <section class="section"><div class="wrap">
 <h2>About the studio</h2>
-<p class="intro">Sandstorm Game is independent: no publisher, no investors, one developer. Dune Clash came out on the App Store in November 2026 and keeps growing: a second resource, a new look and new music arrived within days of launch, and clans are planned next.</p>
+<p class="intro">Sandstorm Game is independent: no publisher, no investors, one developer. Dune Clash came out on the App Store in November 2026 and keeps growing: a second resource, a new look and new music arrived within days of launch, and clans with drones and a second look for the game two weeks after that.</p>
 <p><a href="/about/">About Sandstorm Game</a> · <a href="/press/">Press kit</a> · <a href="mailto:${site.email}">${site.email}</a></p>
 </div></section>`;
   return {
@@ -292,6 +295,7 @@ export function pressPage() {
 <li>Two resources with separate jobs: oil runs the base and the army, scrap pays for everything that defends.</li>
 <li>Combined arms: infantry, vehicles and aircraft, with defenses that are good against some and blind to others.</li>
 <li>Server-checked raids and replays of every attack on your base.</li>
+<li>Clans without chat: clanmates help each other with drones.</li>
 <li>No ads. Made by a single independent developer.</li>
 </ul>
 <h2 id="images">Logos and key art</h2>

@@ -5,7 +5,7 @@ description: Base-building games ask for months of your time. Seven questions to
 category: stories
 order: 3
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: sprites b-barracks-8 b-motor-6 b-rotor-5
 coverAlt: A barracks, a motor works and a rotor pad
 related: games-like-clash-of-clans-dune-clash, free-to-play-guide, is-dune-clash-safe-for-kids-parents-guide
@@ -61,7 +61,7 @@ Many of these games are really about the clan: chat, shared wars, donated troops
 
 Check whether the social side is optional, and whether there is anything to do without it.
 
-**Dune Clash:** there are **no clans and no chat today**. It is a solo game with a ladder. Clans are the next big feature we intend to build. If the clan is why you play this genre, this is the wrong moment for Dune Clash, and we would rather say so.
+**Dune Clash:** clans arrived in December 2026, and they are optional. A clan has **no chat** and no wars: members send each other drones that help in raids, and the clan page is a log that the game writes itself. You can play the whole game alone, with the ladder. If talking to your clan is why you play this genre, Dune Clash does not offer that, and we would rather say so.
 
 ## 6. How does it treat my attention?
 
@@ -96,10 +96,10 @@ Copy this and fill it in for any game you are considering.
 | How long is it? | An honest answer | A few months |
 | What can I lose offline? | A capped share, no rebuilding | 14 to 20% of stores, nothing destroyed |
 | Can results be faked? | Decided on the server | Every raid replayed on the server |
-| Solo or group? | Whichever you want | Solo; no clans yet |
+| Solo or group? | Whichever you want | Either: clans are optional |
 | Attention | No ad-for-reward loop | No ads, no notifications |
 | Leaving | Delete and transfer in the menu | Both |
-| What is missing? | The game should tell you | Clans, chat, other languages |
+| What is missing? | The game should tell you | Chat, clan wars, other languages |
 
 ## One more test: try it for free
 
