@@ -5,7 +5,7 @@ description: Dune Clash is a free strategy game for iPhone and Android. Build a 
 category: basics
 order: 1
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: keyart
 coverAlt: A giant sand worm rises against the sun behind a walled desert base
 related: dune-clash-beginners-guide, is-dune-clash-related-to-dune-or-clash-of-clans, dune-clash-faq
@@ -78,7 +78,7 @@ The game costs nothing to download or to play. Crystals, the premium currency, f
 
 ## Where to play
 
-- **iPhone:** on the [App Store](https://apps.apple.com/app/dune-clash/id6837478004), for iOS 15 or later. The game has not reached the App Store in EU countries yet.
-- **Android:** on [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash), for Android 7.0 or later, in the EU as well.
+- **iPhone:** on the [App Store](https://apps.apple.com/app/dune-clash/id6837478004), for iOS 15 or later.
+- **Android:** on [Google Play](https://play.google.com/store/apps/details?id=com.sandstormgame.duneofclash), for Android 7.0 or later.
 
 If the store says the game is not available, [the FAQ explains why](/blog/dune-clash-faq/#why-can-i-not-find-dune-clash-in-the-app-store-in-my-country). And no, the game is not connected to the Dune films or to Clash of Clans: [here is the story behind the name](/blog/is-dune-clash-related-to-dune-or-clash-of-clans/).

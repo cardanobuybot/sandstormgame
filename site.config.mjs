@@ -36,11 +36,9 @@ export const game = {
     developer: 'https://apps.apple.com/developer/pavels-sirjevs/id6837478006',
     requires: 'iOS 15.0 or later',
     /**
-     * The App Store does not carry the game in the European Union yet (Apple is still confirming the trader status).
-     * Delete this line when it does: the note under the download buttons and the line in llms.txt go away.
-     * The articles that mention it are edited by hand: dune-clash-faq, what-is-dune-clash.
+     * note: a line under the download buttons and in llms.txt when the App Store is missing somewhere. Unset since
+     * 9 December 2026, when Apple verified the trader status and the game reached the App Store in the European Union.
      */
-    note: 'Not in the App Store of EU countries yet',
   },
   googlePlay: {
     /** 'live' since 3 December 2026, when the game left closed testing ('soon' turns the buttons back into "coming soon"). */

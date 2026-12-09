@@ -5,7 +5,7 @@ description: Short answers to the 30 most common questions about Dune Clash: whe
 category: help
 order: 5
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 cover: sprites worm u-flyer b-turret-5
 coverAlt: The Sandmaw, a Flyer and a Turret
 related: what-is-dune-clash, dune-clash-beginners-guide, save-and-transfer-your-base
@@ -48,7 +48,7 @@ Yes. Dune Clash is on [Google Play](https://play.google.com/store/apps/details?i
 
 ### Why can I not find Dune Clash in the App Store in my country?
 
-The game is not listed in the App Store of European Union countries yet, while Apple finishes checking the developer's trader details as EU law requires. Elsewhere, search for "Dune Clash". On Android, Google Play has the game in the EU as well.
+Search for "Dune Clash": the App Store carries it in the European Union too since 9 December 2026, when Apple confirmed the developer's trader details as EU law requires. It needs an iPhone with iOS 15 or later, and it is not offered in China mainland. On Android, Google Play has the game as well.
 
 ### How much space does Dune Clash need?
 
