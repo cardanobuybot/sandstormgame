@@ -136,6 +136,7 @@ ${game.googlePlay.status === 'live' ? `<li><a href="${game.googlePlay.url}" rel=
 </div>
 <p class="small">${esc(disclaimer)} Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
 <p class="small">© ${year} ${site.name}</p>
+<p class="small">Made by <a href="https://cyberdyne-systems-corporation.com" target="_blank" rel="noopener" aria-label="Cyberdyne Systems Corporation" style="text-decoration:none">🦾</a></p>
 </div></footer>`;
 }
 
