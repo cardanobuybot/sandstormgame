@@ -47,7 +47,7 @@ export function gamePage(articles) {
     ['Age rating', `${game.rating.appStore} on the App Store${game.googlePlay.status === 'live' ? `, ${game.rating.googlePlay} on Google Play` : ''}; made for ages ${game.ages}`],
     ['Language', game.language],
     ['Needs', game.googlePlay.status === 'live' ? `${game.appStore.requires}, or ${game.googlePlay.requires}; an internet connection` : `${game.appStore.requires}, or a modern browser; an internet connection`],
-    ['Latest version', game.googlePlay.status === 'live' ? `${game.version.ios} on iPhone, ${game.version.android} on Android` : `${game.version.ios} (November 2026)`],
+    ['Versions used for guide data', game.googlePlay.status === 'live' ? `${game.version.ios} on iPhone, ${game.version.android} on Android` : `${game.version.ios} (November 2026)`],
     ['In the game', `${G.N.buildingCount} buildings, ${G.N.unitCount} units, ${G.N.citadelMax} Citadel levels, two resources`],
   ];
   const body = `<section class="hero">
@@ -73,7 +73,7 @@ export function gamePage(articles) {
 <section class="section band"><div class="wrap">
 <h2>What you do in Dune Clash</h2>
 <div class="duo">
-<article>${G.buildingPic('citadel', 8, 128)}<div><h3>Build a stronghold</h3><p>You start with a Citadel and a patch of sand. Pump oil, cut scrap out of crashed spaceships, and spend both on ${G.N.buildingCount} kinds of buildings. Every building looks different at every level. ${link('dune-clash-buildings-guide', 'All buildings')}</p></div></article>
+<article>${G.buildingPic('citadel', 8, 128)}<div><h3>Build a stronghold</h3><p>You start with a Citadel and a patch of sand. Pump oil, cut scrap out of crashed spaceships, and spend both on ${G.N.buildingCount} kinds of buildings. Every building looks different at every level. ${link('citadel-upgrade-guide', 'Citadel upgrade costs')} · ${link('dune-clash-buildings-guide', 'All buildings')}</p></div></article>
 <article>${G.unitPic('bulwark', 128)}<div><h3>Raise an army</h3><p>Nine units, from riflemen to a heavy bomber. They cost nothing to field and there is no waiting for them to train: fill your army space with any mix you like, every raid. ${link('dune-clash-units-guide', 'All units')}</p></div></article>
 <article>${G.buildingPic('storage', 8, 128)}<div><h3>Raid other commanders</h3><p>Scout a real player's base for ${G.N.scoutSeconds} seconds, then land your troops. You have ${G.N.battleMinutes} minutes to earn up to three stars and carry off oil and scrap. ${link('how-to-get-three-stars-attack-guide', 'How to take three stars')}</p></div></article>
 <article>${G.sprite('worm', 'The Sandmaw, a giant sand worm', 'sprite', 128)}<div><h3>Dodge the Sandmaw</h3><p>In about half of all raids a sand worm comes for whoever is making noise on the ground. It ignores buildings and cannot reach aircraft. Once it surfaces, your troops can kill it. ${link('how-to-beat-the-sandmaw', 'How to beat the Sandmaw')}</p></div></article>
@@ -108,7 +108,7 @@ ${cta('Ready to build?')}
 </div></section>`;
   return {
     path: '/dune-clash/', current: '/dune-clash/', image: '/og/dune-clash.jpg',
-    title: 'Dune Clash: Free Desert Build-and-Raid Strategy Game',
+    title: 'Dune Clash — Free Strategy Game for iPhone and Android',
     description: game.googlePlay.status === 'live' ? 'Dune Clash is a free build-and-raid strategy game for iPhone and Android. Build a desert base, raid other players for oil and scrap, and survive the giant sand worm.' : 'Dune Clash is a free build-and-raid strategy game for iPhone and browsers. Build a desert base, raid other players for oil and scrap, and survive the giant sand worm.',
     body, ld: [orgLd(), gameLd(), crumbsLd([['Home', '/'], ['Dune Clash', '/dune-clash/']]), faqLd(GAME_FAQ.map(([q, text]) => ({ q, text })))],
   };
@@ -198,7 +198,7 @@ export function articlePage(a, articles) {
   if (related.length < 3) related = related.concat(articles.filter((x) => x.category === a.category && x.slug !== a.slug && !related.includes(x)).slice(0, 3 - related.length));
   const toc = a.toc.length >= 3 ? `<nav class="toc${a.toc.length > 8 ? ' long' : ''}" aria-label="On this page"><strong>On this page</strong><ol>${a.toc.map((h) => `<li><a href="#${h.id}">${h.text}</a></li>`).join('')}</ol></nav>` : '';
   const source = a.usesData
-    ? `<p class="source">The numbers on this page are read from the balance data of Dune Clash ${game.version.ios} (iPhone) and ${game.version.android} (Android), as it stood on ${longDate(game.version.data)}. They change when the game is rebalanced; this page is rebuilt from the new data when that happens.</p>`
+    ? `<p class="source">The numbers on this page are read from the balance data of Dune Clash ${game.version.ios} (iPhone) and ${game.version.android} (Android), as it stood on ${longDate(game.version.data)}. In-game values can change with balance updates.</p>`
     : '';
   const updated = a.updated && a.updated !== a.date ? `<span>Updated <time datetime="${a.updated}">${longDate(a.updated)}</time></span>` : '';
   const body = `${crumbs([['Home', '/'], ['Guides', '/blog/'], [a.short, a.path]])}
@@ -227,7 +227,7 @@ ${cta()}
   return {
     path: a.path, current: '/blog/', image: a.og, type: 'article', title: a.title, description: a.description, body, ld: ldItems,
     published: a.date, modified: a.updated,
-    head: `<link rel="alternate" type="text/markdown" href="/blog/${a.slug}.md" title="This guide as plain text">\n`,
+    head: `<link rel="alternate" type="text/markdown" href="${abs('/blog/' + a.slug + '.md')}" title="This guide as plain text">\n`,
   };
 }
 

@@ -463,6 +463,8 @@ export const N = {
   buildingCount: Object.keys(buildings).length,
   unitCount: Object.keys(units).length,
   citadelMax: buildings.citadel.levels.length,
+  citadelTotalOil: num(buildings.citadel.levels.slice(1).reduce((sum, level) => sum + level.cost, 0)),
+  citadelTotalMinutes: num(buildings.citadel.levels.slice(1).reduce((sum, level) => sum + level.time, 0) / 60),
   grid: config.gridSize - 2 * config.baseMargin,
   strip: config.baseMargin,
   matchRange: config.pvp.matchRange,

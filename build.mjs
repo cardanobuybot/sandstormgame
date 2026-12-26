@@ -36,25 +36,25 @@ const env = { css: cssName, year: today.slice(0, 4), logo: { w: Math.round((logo
 
 const articles = loadArticles();
 const pages = [];
-const write = (p, lastmod = today, priority = 0.6) => {
+const write = (p, lastmod = today, priority = 0.6, pictures = []) => {
   const file = p.path.endsWith('/') ? path.join(dist, p.path, 'index.html') : path.join(dist, p.path);
   mkdirSync(path.dirname(file), { recursive: true });
   writeFileSync(file, page(p, env));
-  if (!p.noindex) pages.push({ path: p.path, lastmod, priority });
+  if (!p.noindex) pages.push({ path: p.path, lastmod, priority, pictures });
 };
 
 const newest = articles.reduce((d, a) => ((a.updated ?? a.date) > d ? (a.updated ?? a.date) : d), game.version.data);
 write(homePage(articles, svgSize('brand/logo-stacked.svg')), newest, 1.0);
-write(gamePage(articles), newest, 1.0);
+write(gamePage(articles), newest, 1.0, [1, 2, 3, 4, 5].map((n) => `/img/dc/screen-${n}.webp`));
 write(blogIndex(articles), newest, 0.9);
 write(aboutPage(), game.version.data, 0.5);
 write(pressPage(), game.version.data, 0.5);
 write(privacyPage(), game.version.data, 0.2);
 write(notFoundPage(articles));
 for (const a of articles) {
-  write(articlePage(a, articles), a.updated ?? a.date, 0.8);
+  write(articlePage(a, articles), a.updated ?? a.date, 0.8, [a.thumb]);
   // the same guide as plain text, for people and programs that prefer it
-  writeFileSync(path.join(dist, 'blog', `${a.slug}.md`), `# ${a.title}\n\n${a.description}\n\nSource: ${abs(a.path)}\nPublished by ${site.name} on ${a.date}.\n\n${a.text}\n`);
+  writeFileSync(path.join(dist, 'blog', `${a.slug}.md`), `# ${a.title}\n\n${a.description}\n\nSource: ${abs(a.path)}\nPublished by ${site.name} on ${a.date}.${a.updated ? ` Updated ${a.updated}.` : ''}\n\n${a.text}\n`);
   for (const f of [a.og, a.thumb]) if (!existsSync(path.join(dist, f))) console.warn(`  missing picture ${f} (run node tools/make-covers.mjs)`);
 }
 
@@ -64,8 +64,11 @@ writeFileSync(path.join(dist, 'build.txt'), `${process.env.VERCEL_GIT_COMMIT_SHA
 // ---------- sitemap, robots, feed ----------
 
 writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map((p) => `<url><loc>${abs(p.path)}</loc><lastmod>${p.lastmod}</lastmod><priority>${p.priority.toFixed(1)}</priority></url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${pages.map((p) => `<url><loc>${abs(p.path)}</loc><lastmod>${p.lastmod}</lastmod><priority>${p.priority.toFixed(1)}</priority>${p.pictures.map((src) => {
+    if (!existsSync(path.join(dist, src))) throw new Error(`Missing sitemap image ${src}`);
+    return `<image:image><image:loc>${esc(abs(src))}</image:loc></image:image>`;
+  }).join('')}</url>`).join('\n')}
 </urlset>
 `);
 
@@ -110,13 +113,13 @@ writeFileSync(path.join(dist, 'site.webmanifest'), JSON.stringify({
 
 const android = game.googlePlay.status === 'live' ? `Android (Google Play): ${game.googlePlay.url}` : 'Android: in closed testing on Google Play, not yet public';
 const facts = `- Dune Clash is a free build-and-raid strategy game by ${site.name}, an independent one-person studio.
-- Released on the App Store on ${game.released}${game.googlePlay.status === 'live' ? ` and on Google Play on ${game.googlePlay.released}` : ''}. Current version: ${game.version.ios} (iPhone), ${game.version.android} (Android${game.googlePlay.status === 'live' ? '' : ' test build'}).
+- Released on the App Store on ${game.released}${game.googlePlay.status === 'live' ? ` and on Google Play on ${game.googlePlay.released}` : ''}. Guide data as of ${game.version.data} comes from ${game.version.ios} (iPhone), ${game.version.android} (Android${game.googlePlay.status === 'live' ? '' : ' test build'}).
 - Platforms: iPhone (${game.appStore.requires}): ${game.appStore.url} ; ${android}${game.googlePlay.status === 'live' ? '' : ` ; web browser, nothing to install: ${game.web.url}`}.
 ${game.appStore.note ? '- The App Store does not carry the game in European Union countries yet; it is on its way. The Android version on Google Play is available there.\n' : ''}- Price: free, no ads; optional in-app purchases of crystals (from $0.99). Language: English. App Store age rating: ${game.rating.appStore}; made for ages ${game.ages}.
 - In the game: ${G.N.buildingCount} buildings, ${G.N.unitCount} units, ${G.N.citadelMax} Citadel levels, two resources (oil and scrap), raids of ${G.N.battleMinutes} minutes after ${G.N.scoutSeconds} seconds of scouting.
 - The Sandmaw, a neutral giant sand worm, appears in about ${G.N.wormChance}% of raids, attacks ground units of the attacker, ignores buildings and aircraft, and can be killed once it surfaces.
 - Units cost nothing and have no training time: each raid the attacker may deploy any mix that fits the army space.
-- Every raid is replayed on the server from the attacker's deployment orders, so results cannot be faked.
+- The server checks raids by replaying the attacker's deployment orders.
 - Clans since December 2026: up to ${G.N.clanMembers} players; clanmates send each other drones (repair, scout, supply) kept in a Drone Bay. There is no chat of any kind.
 - The Sandstone look redraws the game for ${G.N.lookPrice} crystals; any base can be visited, and its layout copied for ${G.N.copyLayout} crystals. An internet connection is required.
 - ${disclaimer}`;
@@ -151,7 +154,7 @@ Key facts:
 
 ${facts}
 
-${articles.map((a) => `\n---\n\n# ${a.title}\n\nSource: ${abs(a.path)} (published ${a.date})\n\n${a.description}\n\n${a.text}\n`).join('')}`);
+${articles.map((a) => `\n---\n\n# ${a.title}\n\nSource: ${abs(a.path)} (published ${a.date}${a.updated ? `, updated ${a.updated}` : ''})\n\n${a.description}\n\n${a.text}\n`).join('')}`);
 
 // ---------- checks: every link and picture on the site must lead somewhere ----------
 

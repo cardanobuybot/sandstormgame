@@ -1,16 +1,19 @@
 ---
-title: How to Beat the Sandmaw, the Giant Sand Worm of Dune Clash
+title: How to Beat the Sandmaw in Dune Clash
 short: How to beat the Sandmaw
-description: The Sandmaw shows up in half of all raids in Dune Clash. When it comes, what it hunts, how much health it has and three reliable ways to deal with it.
+description: Survive the sand worm in Dune Clash by spacing out ground troops, timing your next wave and using aircraft. See how Sandmaw health scales with army space.
 category: guides
 order: 10
 date: 2026-11-25
+updated: 2026-12-26
 cover: shot worm worm
 coverAlt: The Sandmaw bursting out of the sand in the middle of a raid
 related: scouting-guide-30-seconds, air-units-guide-flyer-thunderwing, sand-worms-in-games-and-fiction
 ---
 
-Every raid in Dune Clash has two sides. Half of them have a third: the Sandmaw, a giant sand worm that belongs to nobody and eats whatever walks on the sand. It can ruin a perfect attack in ten seconds. It can also be dodged, outlasted or killed, once you know its rules.
+To beat the Sandmaw in [Dune Clash](/dune-clash/), spread out your ground troops and keep aircraft near the fight. The worm can only take damage above the sand. When it surfaces, nearby troops attack automatically.
+
+If you would rather wait it out, keep the next wave in reserve. The worm leaves after {{n:wormStay}} seconds. Check your raid timer first so you still have time to take down the Citadel.
 
 {{shot:worm|The Sandmaw surfaces under a group of troops.}}
 

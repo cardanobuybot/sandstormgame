@@ -1,16 +1,21 @@
 ---
-title: Citadel Upgrade Guide: What Every Level Unlocks (1 to 8)
+title: Dune Clash Citadel Upgrades — Costs, Times and Unlocks
 short: Citadel upgrade guide
-description: Cost, time and rewards for every Citadel level in Dune Clash, the buildings and units each one unlocks, and how to tell when you are ready to upgrade.
+description: Compare oil costs, build times, crystal rewards and new units for Citadel levels 1–8 in Dune Clash. Check your storage before starting the next upgrade.
 category: guides
 order: 4
 date: 2026-11-25
+updated: 2026-12-26
 cover: sprites b-citadel-1 b-citadel-4 b-citadel-8
 coverAlt: The Citadel at levels 1, 4 and 8
 related: dune-clash-buildings-guide, oil-and-scrap-economy-guide, free-to-play-guide
 ---
 
-The Citadel is the one building that decides everything else. Its level sets which buildings and units you have, how many, how high they go, how many builders you own and who you are matched against. This page has the full table and a plan for each level.
+In [Dune Clash](/dune-clash/), upgrading your Citadel from level 7 to level 8 costs **{{b:citadel.8.cost}} oil** and takes **{{b:citadel.8.time}}**. Before you start saving, check your oil storage limit. If it falls short, upgrade your tanks first.
+
+## How much oil does it take to reach Citadel level 8?
+
+The seven upgrades from level 1 to level 8 cost **{{n:citadelTotalOil}} oil** in total. Their timers add up to {{n:citadelTotalMinutes}} minutes before any speed-ups. Budget separately for storage, defenses and time spent collecting oil. Use the table below to find your next target and the new units it unlocks.
 
 {{gallery:citadel}}
 

@@ -42,11 +42,11 @@ export const gameLd = () => ({
   genre: game.genre, applicationCategory: 'GameApplication', applicationSubCategory: 'Strategy',
   gamePlatform: ['iOS', ...(game.googlePlay.status === 'live' ? ['Android'] : ['Web browser'])],
   operatingSystem: game.googlePlay.status === 'live' ? `${game.appStore.requires}; ${game.googlePlay.requires}` : game.appStore.requires,
-  inLanguage: site.lang, datePublished: game.released, softwareVersion: game.version.ios,
+  inLanguage: site.lang, datePublished: game.released,
   playMode: 'MultiPlayer', isAccessibleForFree: true, contentRating: `App Store ${game.rating.appStore}${game.googlePlay.status === 'live' ? `; Google Play ${game.rating.googlePlay}` : ''}`,
   author: { '@id': ORG }, publisher: { '@id': ORG },
   offers: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : [])].map((url) => ({ '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url })),
-  installUrl: game.appStore.url,
+  installUrl: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : [])],
   sameAs: [game.appStore.url, ...(game.googlePlay.status === 'live' ? [game.googlePlay.url] : [game.web.url])],
 });
 
@@ -65,7 +65,7 @@ export const articleLd = (a) => ({
   image: [abs(a.og)], datePublished: a.date, dateModified: a.updated ?? a.date,
   author: { '@type': 'Organization', '@id': ORG, name: site.author, url: `${site.url}/about/` },
   publisher: { '@id': ORG }, mainEntityOfPage: abs(a.path), inLanguage: site.lang,
-  articleSection: a.section, wordCount: a.words, about: { '@id': GAME },
+  articleSection: a.section, wordCount: a.words, about: { '@type': 'VideoGame', '@id': GAME, name: game.name, url: abs('/dune-clash/') },
 });
 
 const ld = (items) => items.length
